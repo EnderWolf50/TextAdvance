@@ -124,9 +124,9 @@ c761ed44f3	TextAdvance/Gui/TabConfig.cs	80	translate	P1	Automatically fills item
 b7395409ea	TextAdvance/Gui/TabConfig.cs	84	translate	P1	Automatically confirms cutscene skips upon pressing ESC.	Cutscene=過場動畫#Addon:1207:0	按下 ESC 後自動確認跳過過場動畫。	
 2d2137aed0	TextAdvance/Gui/TabConfig.cs	85	translate	P1	Automatic interaction with quest-related object (IN)	Quest=任務#Addon:12723:0	自動與任務相關物件互動 (IN)	
 592fa7e691	TextAdvance/Gui/TabConfig.cs	86	translate	P1	Automatically interacts with nearby quest-related NPCs and objects.	NPCs=NPC#glossary;Quest=任務#Addon:12723:0	自動與附近任務相關的 NPC 與物件互動。	
-52109f8947	TextAdvance/Gui/TabConfig.cs	89	translate	P1	Overlay		疊加顯示	glossary: overlay=疊加顯示 (not in the 7.31 sheets)
-daeab5a224	TextAdvance/Gui/TabConfig.cs	92	translate	P1	Enable overlay when plugin is enabled	plugin=插件#glossary	插件啟用時啟用疊加顯示	glossary: overlay=疊加顯示 (not in the 7.31 sheets)
-602de0931a	TextAdvance/Gui/TabConfig.cs	96	translate	P1	Overlay offset		疊加顯示位移	glossary: overlay=疊加顯示 (not in the 7.31 sheets)
+52109f8947	TextAdvance/Gui/TabConfig.cs	89	translate	P1	Overlay		覆蓋層	glossary: overlay=覆蓋層 (not in the 7.31 sheets)
+daeab5a224	TextAdvance/Gui/TabConfig.cs	92	translate	P1	Enable overlay when plugin is enabled	plugin=插件#glossary	插件啟用時啟用覆蓋層	glossary: overlay=覆蓋層 (not in the 7.31 sheets)
+602de0931a	TextAdvance/Gui/TabConfig.cs	96	translate	P1	Overlay offset		覆蓋層位移	glossary: overlay=覆蓋層 (not in the 7.31 sheets)
 6d9f7c4961	TextAdvance/Gui/TabConfig.cs	100	translate	P1	Notifications	!Notifications=訊息清單#Addon:2760:0;!Notifications=訊息通知#Addon:11116:0	通知	
 535ae24cad	TextAdvance/Gui/TabConfig.cs	103	translate	P1	Disable manual plugin state change notification	plugin=插件#glossary	停用手動變更插件狀態的通知	
 c29616a6e5	TextAdvance/Gui/TabConfig.cs	104	translate	P1	Disable notification upon login if character has auto-enable on		停用角色已開啟自動啟用時的登入通知	
