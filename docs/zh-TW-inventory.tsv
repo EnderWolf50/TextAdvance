@@ -107,9 +107,9 @@ da42379627	TextAdvance/Gui/TabConfig.cs	41	translate	P1	Enable finder when plugi
 25dc9e20db	TextAdvance/Gui/TabConfig.cs	63	internal-id	-				
 1f0520ca2d	TextAdvance/Gui/TabConfig.cs	66	translate	P1	Functions	!Functions=任務內功能#Addon:10062:0	功能	
 2cd0047106	TextAdvance/Gui/TabConfig.cs	69	translate	P1	Automatic quest accept (QA)	Quest=任務#Addon:12723:0	自動接受任務 (QA)	
-c41117e0fc	TextAdvance/Gui/TabConfig.cs	70	translate	P1	Automatically accepts new quests when talking to quest initiating NPC	NPC=NPC角色#Addon:13149:0	與發布任務的 NPC角色交談時自動接受新任務	
+c41117e0fc	TextAdvance/Gui/TabConfig.cs	70	translate	P1	Automatically accepts new quests when talking to quest initiating NPC	NPC=NPC#glossary	與發布任務的 NPC 交談時自動接受新任務	
 c27e896e37	TextAdvance/Gui/TabConfig.cs	71	translate	P1	Automatic quest complete (QC)	Quest=任務#Addon:12723:0	自動完成任務 (QC)	
-480a314620	TextAdvance/Gui/TabConfig.cs	72	translate	P1	Automatically completes quests when talking to NPC that completes quest	NPC=NPC角色#Addon:13149:0	與完成任務的 NPC角色交談時自動完成任務	
+480a314620	TextAdvance/Gui/TabConfig.cs	72	translate	P1	Automatically completes quests when talking to NPC that completes quest	NPC=NPC#glossary	與完成任務的 NPC 交談時自動完成任務	
 4db0d885d5	TextAdvance/Gui/TabConfig.cs	73	translate	P1	Automatic reward pick (RP)	!RP=績點#Addon:9583:0;Reward=報酬#Addon:463:0	自動選擇報酬 (RP)	
 71e9ae1553	TextAdvance/Gui/TabConfig.cs	74	translate	P1	Automatically picks quest completion reward based on simple rules that are configured below	Quest=任務#Addon:12723:0;Reward=報酬#Addon:463:0	依下方設定的簡單規則自動選擇任務完成報酬	
 5b8d6def57	TextAdvance/Gui/TabConfig.cs	75	translate	P1	Automatic talk skip (TS)		自動跳過對話 (TS)	
@@ -123,7 +123,7 @@ c761ed44f3	TextAdvance/Gui/TabConfig.cs	80	translate	P1	Automatically fills item
 57504aee06	TextAdvance/Gui/TabConfig.cs	83	translate	P1	Automatic cutscene skip confirmation (CC)	Cutscene=過場動畫#Addon:1207:0	自動確認跳過過場動畫 (CC)	
 b7395409ea	TextAdvance/Gui/TabConfig.cs	84	translate	P1	Automatically confirms cutscene skips upon pressing ESC.	Cutscene=過場動畫#Addon:1207:0	按下 ESC 後自動確認跳過過場動畫。	
 2d2137aed0	TextAdvance/Gui/TabConfig.cs	85	translate	P1	Automatic interaction with quest-related object (IN)	Quest=任務#Addon:12723:0	自動與任務相關物件互動 (IN)	
-592fa7e691	TextAdvance/Gui/TabConfig.cs	86	translate	P1	Automatically interacts with nearby quest-related NPCs and objects.	NPCs=NPC角色#Addon:7692:0;Quest=任務#Addon:12723:0	自動與附近任務相關的 NPC角色與物件互動。	
+592fa7e691	TextAdvance/Gui/TabConfig.cs	86	translate	P1	Automatically interacts with nearby quest-related NPCs and objects.	NPCs=NPC#glossary;Quest=任務#Addon:12723:0	自動與附近任務相關的 NPC 與物件互動。	
 52109f8947	TextAdvance/Gui/TabConfig.cs	89	translate	P1	Overlay		疊加顯示	glossary: overlay=疊加顯示 (not in the 7.31 sheets)
 daeab5a224	TextAdvance/Gui/TabConfig.cs	92	translate	P1	Enable overlay when plugin is enabled	plugin=插件#glossary	插件啟用時啟用疊加顯示	glossary: overlay=疊加顯示 (not in the 7.31 sheets)
 602de0931a	TextAdvance/Gui/TabConfig.cs	96	translate	P1	Overlay offset		疊加顯示位移	glossary: overlay=疊加顯示 (not in the 7.31 sheets)
@@ -213,7 +213,7 @@ b6a9bafab0	TextAdvance/Gui/TabSplatoon.cs	25	translate	P1	Quest target indicator
 7f978ae401	TextAdvance/Gui/TabSplatoon.cs	26	translate	P1	Quest target indicator tether	Quest=任務#Addon:12723:0	任務目標標示連線	
 0ada9498cd	TextAdvance/Gui/TabSplatoon.cs	28	translate	P1	Quest target indicator thickness	Quest=任務#Addon:12723:0	任務目標標示粗細	
 10647b93ea	TextAdvance/Gui/TabSplatoon.cs	30	translate	P1	Enable event object finder		啟用事件物件搜尋器	
-5e085f523d	TextAdvance/Gui/TabSplatoon.cs	31	translate	P1	Enable event NPC finder	NPC=NPC角色#Addon:13149:0	啟用事件 NPC角色搜尋器	
+5e085f523d	TextAdvance/Gui/TabSplatoon.cs	31	translate	P1	Enable event NPC finder	NPC=NPC#glossary	啟用事件 NPC 搜尋器	
 1fa611c65e	TextAdvance/Gui/TabSplatoon.cs	33	translate	P1	Display only while holding key		僅在按住按鍵時顯示	
 c7c27fcee0	TextAdvance/Gui/TabTerritory.cs	12	translate	P1	Global enable overrides local settings		全域啟用優先於區域設定	
 94fa562c94	TextAdvance/Gui/TabTerritory.cs	13	translate	P1	If this checkbox is checked, when enabling plugin with /at command per area settings will become irrelevant 	plugin=插件#glossary	若勾選此項，使用 /at 指令啟用插件時，各區域設定將不再適用，	
@@ -240,7 +240,7 @@ a19386bcec	TextAdvance/Gui/TabTerritory.cs	62	translate	P1	Automatic request fil
 2d051f15bf	TextAdvance/Gui/TabTerritory.cs	63	translate	P1	Automatic ESC press during cutscene	Cutscene=過場動畫#Addon:1207:0	過場動畫中自動按下 ESC	
 021d699a77	TextAdvance/Gui/TabTerritory.cs	64	translate	P1	Automatic cutscene skip confirmation	Cutscene=過場動畫#Addon:1207:0	自動確認跳過過場動畫	
 7421b68016	TextAdvance/Gui/TabTerritory.cs	65	translate	P1	Automatic interaction with quest-related object (IN)	Quest=任務#Addon:12723:0	自動與任務相關物件互動 (IN)	
-0e598895c9	TextAdvance/Gui/TabTerritory.cs	66	translate	P1	Automatically interacts with nearby quest-related NPCs and objects.	NPCs=NPC角色#Addon:7692:0;Quest=任務#Addon:12723:0	自動與附近任務相關的 NPC角色與物件互動。	
+0e598895c9	TextAdvance/Gui/TabTerritory.cs	66	translate	P1	Automatically interacts with nearby quest-related NPCs and objects.	NPCs=NPC#glossary;Quest=任務#Addon:12723:0	自動與附近任務相關的 NPC 與物件互動。	
 7c860d1348	TextAdvance/Gui/TabTerritory.cs	68	translate	P1	Display quest target indicators	Quest=任務#Addon:12723:0	顯示任務目標標示	
 983089e9a1	TextAdvance/Gui/TabTerritory.cs	69	translate	P1	Quest target indicator color	Quest=任務#Addon:12723:0	任務目標標示顏色	
 a4acdd0b7b	TextAdvance/Gui/TabTerritory.cs	70	translate	P1	Quest target indicator tether	Quest=任務#Addon:12723:0	任務目標標示連線	
