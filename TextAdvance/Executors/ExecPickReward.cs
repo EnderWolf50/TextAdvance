@@ -36,7 +36,7 @@ namespace TextAdvance.Executors
                     {
                         if (Svc.Data.GetExcelSheet<Item>().GetRowOrDefault(x.ItemID) == null)
                         {
-                            DuoLog.Warning($"Encountered unknown item id: {x.ItemID}. Selecting cancelled. Please report this error with logs and screenshot.");
+                            DuoLog.Warning(Loc.F("Encountered unknown item id: {0}. Selecting cancelled. Please report this error with logs and screenshot.", x.ItemID));
                             return;
                         }
                     }
@@ -46,7 +46,7 @@ namespace TextAdvance.Executors
                             if (x == PickRewardMethod.Gil_sacks && TrySelectGil(r.OptionalRewards, out var index))
                             {
                                 PluginLog.Information($"Selecting {index} = {r.OptionalRewards[index].Name} because it's gil sack");
-                                if (!C.PickRewardSilent) ChatPrinter.Green($"[TextAdvance] Auto-selected optional reward {index + 1}/{r.OptionalRewards.Count}: {r.OptionalRewards[index].Name} (gil)");
+                                if (!C.PickRewardSilent) ChatPrinter.Green(Loc.F("[TextAdvance] Auto-selected optional reward {0}/{1}: {2} (gil)", index + 1, r.OptionalRewards.Count, r.OptionalRewards[index].Name));
                                 S.Memory.PickRewardItemUnsafe((nint)canvas, index);
                                 return;
                             }
@@ -55,7 +55,7 @@ namespace TextAdvance.Executors
                             if (x == PickRewardMethod.Highest_vendor_value && TrySelectHighestVendorValue(r.OptionalRewards, out var index))
                             {
                                 PluginLog.Information($"Selecting {index} = {r.OptionalRewards[index].Name} because it's highest vendor value");
-                                if (!C.PickRewardSilent) ChatPrinter.Green($"[TextAdvance] Auto-selected optional reward {index + 1}/{r.OptionalRewards.Count}: {r.OptionalRewards[index].Name} (highest value)");
+                                if (!C.PickRewardSilent) ChatPrinter.Green(Loc.F("[TextAdvance] Auto-selected optional reward {0}/{1}: {2} (highest value)", index + 1, r.OptionalRewards.Count, r.OptionalRewards[index].Name));
                                 S.Memory.PickRewardItemUnsafe((nint)canvas, index);
                                 return;
                             }
@@ -64,7 +64,7 @@ namespace TextAdvance.Executors
                             if (x == PickRewardMethod.Gear_coffer && TrySelectCoffer(r.OptionalRewards, out var index))
                             {
                                 PluginLog.Information($"Selecting {index} = {r.OptionalRewards[index].Name} because it's coffer");
-                                if (!C.PickRewardSilent) ChatPrinter.Green($"[TextAdvance] Auto-selected optional reward {index + 1}/{r.OptionalRewards.Count}: {r.OptionalRewards[index].Name} (coffer)");
+                                if (!C.PickRewardSilent) ChatPrinter.Green(Loc.F("[TextAdvance] Auto-selected optional reward {0}/{1}: {2} (coffer)", index + 1, r.OptionalRewards.Count, r.OptionalRewards[index].Name));
                                 S.Memory.PickRewardItemUnsafe((nint)canvas, index);
                                 return;
                             }
@@ -73,7 +73,7 @@ namespace TextAdvance.Executors
                             if (x == PickRewardMethod.Equipable_item_for_current_job && TrySelectCurrentJobItem(r.OptionalRewards, out var index))
                             {
                                 PluginLog.Information($"Selecting {index} = {r.OptionalRewards[index].Name} because it's current job item");
-                                if (!C.PickRewardSilent) ChatPrinter.Green($"[TextAdvance] Auto-selected optional reward {index + 1}/{r.OptionalRewards.Count}: {r.OptionalRewards[index].Name} (equipable)");
+                                if (!C.PickRewardSilent) ChatPrinter.Green(Loc.F("[TextAdvance] Auto-selected optional reward {0}/{1}: {2} (equipable)", index + 1, r.OptionalRewards.Count, r.OptionalRewards[index].Name));
                                 S.Memory.PickRewardItemUnsafe((nint)canvas, index);
                                 return;
                             }
@@ -82,7 +82,7 @@ namespace TextAdvance.Executors
                             if (x == PickRewardMethod.High_quality_gear && TrySelectHighQualityGear(r.OptionalRewards, out var index))
                             {
                                 PluginLog.Information($"Selecting {index} = {r.OptionalRewards[index].Name} because it's high quality gear item");
-                                if (!C.PickRewardSilent) ChatPrinter.Green($"[TextAdvance] Auto-selected optional reward {index + 1}/{r.OptionalRewards.Count}: {r.OptionalRewards[index].Name} (HQ gear item)");
+                                if (!C.PickRewardSilent) ChatPrinter.Green(Loc.F("[TextAdvance] Auto-selected optional reward {0}/{1}: {2} (HQ gear item)", index + 1, r.OptionalRewards.Count, r.OptionalRewards[index].Name));
                                 S.Memory.PickRewardItemUnsafe((nint)canvas, index);
                                 return;
                             }
@@ -90,7 +90,7 @@ namespace TextAdvance.Executors
                     }
                     var rand = Random.Next(r.OptionalRewards.Count);
                     PluginLog.Information($"Selecting random reward: {rand} - {r.OptionalRewards[rand].Name}");
-                    if (!C.PickRewardSilent) ChatPrinter.Green($"[TextAdvance] Auto-selected optional reward {rand + 1}/{r.OptionalRewards.Count}: {r.OptionalRewards[rand].Name} (random)");
+                    if (!C.PickRewardSilent) ChatPrinter.Green(Loc.F("[TextAdvance] Auto-selected optional reward {0}/{1}: {2} (random)", rand + 1, r.OptionalRewards.Count, r.OptionalRewards[rand].Name));
                     S.Memory.PickRewardItemUnsafe((nint)canvas, rand);
                     return;
                 }

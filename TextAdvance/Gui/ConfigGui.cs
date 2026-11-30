@@ -22,12 +22,12 @@ public class ConfigGui : ConfigWindow
         {
             PatreonBanner.DrawRight();
             ImGuiEx.EzTabBar("TextAdvanceTab", PatreonBanner.Text,
-                ("General config", TabConfig.Draw, null, true),
-                ("Target indicators", TabSplatoon.Draw, null, true),
-                ("Auto-enable", TabChars.Draw, null, true),
-                ("Per area config", TabTerritory.Draw, null, true),
+                (Loc.T("General config"), TabConfig.Draw, null, true),
+                (Loc.T("Target indicators"), TabSplatoon.Draw, null, true),
+                (Loc.T("Auto-enable"), TabChars.Draw, null, true),
+                (Loc.T("Per area config"), TabTerritory.Draw, null, true),
                 InternalLog.ImGuiTab(),
-                ("Debug", TabDebug.Draw, ImGuiColors.DalamudGrey3, true)
+                (Loc.T("Debug"), TabDebug.Draw, ImGuiColors.DalamudGrey3, true)
                 );
         }
         ImGui.EndChild();

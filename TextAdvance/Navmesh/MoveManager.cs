@@ -35,12 +35,12 @@ public unsafe class MoveManager
         if (!Player.Available) return;
         if (AgentMap.Instance()->IsFlagMarkerSet == false)
         {
-            DuoLog.Warning($"Flag is not set");
+            DuoLog.Warning(Loc.T("Flag is not set"));
             return;
         }
         if (AgentMap.Instance()->FlagMapMarker.TerritoryId != Svc.ClientState.TerritoryType)
         {
-            DuoLog.Warning($"Flag is in different zone than current");
+            DuoLog.Warning(Loc.T("Flag is in different zone than current"));
             return;
         }
         var m = AgentMap.Instance()->FlagMapMarker;
@@ -61,7 +61,7 @@ public unsafe class MoveManager
         }
         if (pos == null)
         {
-            DuoLog.Error($"Failed to move to flag");
+            DuoLog.Error(Loc.T("Failed to move to flag"));
             return;
         }
         this.EnqueueMoveAndInteract(new(pos.Value, 0, true), 3f);
@@ -87,7 +87,7 @@ public unsafe class MoveManager
         }
         if (pos == null)
         {
-            DuoLog.Error($"Failed to move to 2d point");
+            DuoLog.Error(Loc.T("Failed to move to 2d point"));
             return;
         }
         data.Position = pos.Value;
@@ -321,7 +321,7 @@ public unsafe class MoveManager
             }
             else
             {
-                DuoLog.Error($"Stuck, move manually");
+                DuoLog.Error(Loc.T("Stuck, move manually"));
                 P.NavmeshManager.Stop();
                 return null;
             }

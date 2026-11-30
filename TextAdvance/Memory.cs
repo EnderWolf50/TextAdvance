@@ -17,7 +17,7 @@ public unsafe class Memory
     {
         if (canvas < 1024)
         {
-            DuoLog.Error($"TextAdvance anti-crash: canvas={canvas:X16} invalid data detected. Please report to developer.");
+            DuoLog.Error(Loc.F("TextAdvance anti-crash: canvas={0:X16} invalid data detected. Please report to developer.", canvas));
             return;
         }
         var emptyBytes = stackalloc byte[50];

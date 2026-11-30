@@ -1,0 +1,424 @@
+id	file	line	state	priority	en	terms	zh	note
+17a550cef6	TextAdvance/Executors/ExecAutoInteract.cs	104	internal-id	-	Occupied	Occupied=佔領數#Addon:8962:0		EzThrottler key
+3268a7a953	TextAdvance/Executors/ExecAutoInteract.cs	107	internal-id	-	Occupied	Occupied=佔領數#Addon:8962:0		EzThrottler key
+e4ffd3fbc6	TextAdvance/Executors/ExecAutoInteract.cs	153	preserve	-	SetTargetIN			
+b05c5ab2ac	TextAdvance/Executors/ExecConfirmCutsceneSkip.cs	13	preserve	-	SelectString			
+281f57d983	TextAdvance/Executors/ExecConfirmCutsceneSkip.cs	20	log	-	1: {0}			
+75124ad8bc	TextAdvance/Executors/ExecConfirmCutsceneSkip.cs	22	preserve	-	SkipCutsceneConfirm			
+f61a37d92c	TextAdvance/Executors/ExecConfirmCutsceneSkip.cs	24	log	-	Selecting cutscene skipping			
+a8d3b2c0b4	TextAdvance/Executors/ExecPickReward.cs	21	preserve	-	JournalResult			
+455e85e8b8	TextAdvance/Executors/ExecPickReward.cs	28	log	-	Component: {0:X16}			
+de339437aa	TextAdvance/Executors/ExecPickReward.cs	34	log	-	Preparing to select optional reward item. Candidates: ({0})\n{1}			
+041bd29f5f	TextAdvance/Executors/ExecPickReward.cs	34	log	-	ID:{0} / Icon:{1} / Amount:{2} / Name:{3} 	ID=編號#Addon:1897:0		
+9f967c5925	TextAdvance/Executors/ExecPickReward.cs	34	preserve	-	\n			
+9d4f4a8724	TextAdvance/Executors/ExecPickReward.cs	39	translate	P0	Encountered unknown item id: {0}. Selecting cancelled. Please report this error with logs and screenshot.		遇到未知的物品 ID：{0}。已取消選擇。請附上日誌與截圖回報此錯誤。	
+4e5872101b	TextAdvance/Executors/ExecPickReward.cs	48	log	-	Selecting {0} = {1} because it's gil sack			
+c9a537c443	TextAdvance/Executors/ExecPickReward.cs	49	translate	P0	[TextAdvance] Auto-selected optional reward {0}/{1}: {2} (gil)	Reward=報酬#Addon:463:0;gil=Gil#Addon:830:0	[TextAdvance] 已自動選擇可選報酬 {0}/{1}：{2}（Gil）	
+ca2861bb96	TextAdvance/Executors/ExecPickReward.cs	57	log	-	Selecting {0} = {1} because it's highest vendor value			
+77f8111ffd	TextAdvance/Executors/ExecPickReward.cs	58	translate	P0	[TextAdvance] Auto-selected optional reward {0}/{1}: {2} (highest value)	Reward=報酬#Addon:463:0	[TextAdvance] 已自動選擇可選報酬 {0}/{1}：{2}（最高價值）	
+63ac60aa7d	TextAdvance/Executors/ExecPickReward.cs	66	log	-	Selecting {0} = {1} because it's coffer			
+f5cfb75540	TextAdvance/Executors/ExecPickReward.cs	67	translate	P0	[TextAdvance] Auto-selected optional reward {0}/{1}: {2} (coffer)	Reward=報酬#Addon:463:0;coffer=寶箱#Addon:13562:0	[TextAdvance] 已自動選擇可選報酬 {0}/{1}：{2}（寶箱）	
+f33dad44f0	TextAdvance/Executors/ExecPickReward.cs	75	log	-	Selecting {0} = {1} because it's current job item			
+028e960638	TextAdvance/Executors/ExecPickReward.cs	76	translate	P0	[TextAdvance] Auto-selected optional reward {0}/{1}: {2} (equipable)	Reward=報酬#Addon:463:0	[TextAdvance] 已自動選擇可選報酬 {0}/{1}：{2}（可裝備）	
+3057520110	TextAdvance/Executors/ExecPickReward.cs	84	log	-	Selecting {0} = {1} because it's high quality gear item			
+d52bd66e79	TextAdvance/Executors/ExecPickReward.cs	85	translate	P0	[TextAdvance] Auto-selected optional reward {0}/{1}: {2} (HQ gear item)	Reward=報酬#Addon:463:0;HQ=優質#Addon:493:0;Gear=裝備#Addon:3272:0	[TextAdvance] 已自動選擇可選報酬 {0}/{1}：{2}（優質裝備）	
+03542ad5eb	TextAdvance/Executors/ExecPickReward.cs	92	log	-	Selecting random reward: {0} - {1}			
+762f2a525b	TextAdvance/Executors/ExecPickReward.cs	93	translate	P0	[TextAdvance] Auto-selected optional reward {0}/{1}: {2} (random)	Reward=報酬#Addon:463:0	[TextAdvance] 已自動選擇可選報酬 {0}/{1}：{2}（隨機）	
+b2f81b44ba	TextAdvance/Executors/ExecPickReward.cs	102	preserve	-	JournalResult			
+9597493cf3	TextAdvance/Executors/ExecPickReward.cs	137	log	-	Gear string was {0}			
+27ab1ddd32	TextAdvance/Executors/ExecPickReward.cs	143	log	-	Accessory string was {0}			
+b89c4e1383	TextAdvance/Executors/ExecQuestAccept.cs	11	preserve	-	JournalAccept			
+8e326a86a8	TextAdvance/Executors/ExecQuestAccept.cs	16	preserve	-	JournalAcceptAccept			
+d09473bc7c	TextAdvance/Executors/ExecQuestAccept.cs	18	log	-	Accepting quest			
+32f47e3e18	TextAdvance/Executors/ExecQuestComplete.cs	12	preserve	-	JournalResult			
+99efa82a0b	TextAdvance/Executors/ExecQuestComplete.cs	17	preserve	-	JournalResultComplete			
+a3dd6c459d	TextAdvance/Executors/ExecQuestComplete.cs	19	log	-	Completing quest			
+f73c668aaf	TextAdvance/Executors/ExecRequestComplete.cs	12	internal-id	-	Request			addon name
+ffa54515ea	TextAdvance/Executors/ExecRequestComplete.cs	22	internal-id	-	Handin			EzThrottler key
+0fdf86a254	TextAdvance/Executors/ExecRequestComplete.cs	24	log	-	Handing over request			
+1af1a539f1	TextAdvance/Executors/ExecRequestFill.cs	21	internal-id	-	Request			addon name
+eef56733bb	TextAdvance/Executors/ExecRequestFill.cs	50	preserve	-	ContextIconMenu			
+14a895872f	TextAdvance/Executors/ExecRequestFill.cs	64	log	-	Filled slot {0}			
+91b97a3773	TextAdvance/Executors/ExecRequestFill.cs	73	internal-id	-	Request			addon name
+a314998948	TextAdvance/Executors/ExecSkipTalk.cs	15	internal-id	-	Talk			addon name
+e29f88543a	TextAdvance/Executors/ExecSkipTalk.cs	16	internal-id	-	Talk			addon name
+53097561c7	TextAdvance/Executors/ExecSkipTalk.cs	21	internal-id	-	Talk			addon name
+8a1a6f09c8	TextAdvance/Executors/ExecSkipTalk.cs	22	internal-id	-	Talk			addon name
+06b93cca84	TextAdvance/Gui/ConfigGui.cs	21	internal-id	-	Child			
+fd004c7f7a	TextAdvance/Gui/ConfigGui.cs	24	internal-id	-	TextAdvanceTab			
+8896988201	TextAdvance/Gui/ConfigGui.cs	25	translate	P1	General config		一般設定	
+ade2b4379e	TextAdvance/Gui/ConfigGui.cs	26	translate	P1	Target indicators		目標標示	
+7703140481	TextAdvance/Gui/ConfigGui.cs	27	translate	P1	Auto-enable		自動啟用	
+3f8f758cc5	TextAdvance/Gui/ConfigGui.cs	28	translate	P1	Per area config		各區域設定	
+bdfb48979d	TextAdvance/Gui/ConfigGui.cs	30	translate	P1	Debug		除錯	
+8870de72a6	TextAdvance/Gui/EntityOverlay.cs	87	internal-id	-				
+5ed39d362c	TextAdvance/Gui/EntityOverlay.cs	92	internal-id	-				
+5ffbb517c5	TextAdvance/Gui/EntityOverlay.cs	105	preserve	-	{0}			
+e743f980a2	TextAdvance/Gui/Overlay.cs	7	internal-id	-	TextAdvance overlay			window ID of a title-less overlay
+501cae0cb3	TextAdvance/Gui/Overlay.cs	38	preserve	-	TextAdvance: 			plugin name
+e44b265fbb	TextAdvance/Gui/Overlay.cs	42	preserve	-	QA			feature abbreviation, also kept in the translated setting labels
+42bfa80795	TextAdvance/Gui/Overlay.cs	44	preserve	-	 | 			
+7e27a4a1f4	TextAdvance/Gui/Overlay.cs	46	preserve	-	QC			feature abbreviation, also kept in the translated setting labels
+8ab7dc3271	TextAdvance/Gui/Overlay.cs	48	preserve	-	 | 			
+c50c600f69	TextAdvance/Gui/Overlay.cs	50	preserve	-	RP			feature abbreviation, also kept in the translated setting labels
+59f227807e	TextAdvance/Gui/Overlay.cs	52	preserve	-	 | 			
+ede3411512	TextAdvance/Gui/Overlay.cs	54	preserve	-	CS			feature abbreviation, also kept in the translated setting labels
+f1d5437de9	TextAdvance/Gui/Overlay.cs	56	preserve	-	 | 			
+2087cb4761	TextAdvance/Gui/Overlay.cs	58	preserve	-	CC			feature abbreviation, also kept in the translated setting labels
+c719c59d1d	TextAdvance/Gui/Overlay.cs	60	preserve	-	 | 			
+a3581e516b	TextAdvance/Gui/Overlay.cs	62	preserve	-	RH			feature abbreviation, also kept in the translated setting labels
+9bbd8dd737	TextAdvance/Gui/Overlay.cs	64	preserve	-	 | 			
+6017268ddb	TextAdvance/Gui/Overlay.cs	66	preserve	-	RF			feature abbreviation, also kept in the translated setting labels
+bed398969d	TextAdvance/Gui/Overlay.cs	68	preserve	-	 | 			
+04a9c24c9e	TextAdvance/Gui/Overlay.cs	70	preserve	-	TS			feature abbreviation, also kept in the translated setting labels
+6edfe9d7cc	TextAdvance/Gui/Overlay.cs	72	preserve	-	 | 			
+6ef72124e4	TextAdvance/Gui/Overlay.cs	74	preserve	-	IN			feature abbreviation, also kept in the translated setting labels
+a9751ef56d	TextAdvance/Gui/Overlay.cs	82	translate	P1	paused externally		已被外部暫停	
+c18b9b66f8	TextAdvance/Gui/ProgressOverlay.cs	6	internal-id	-	TextAdvance progress overlay			window ID of a title-less overlay
+3d8a7c1a10	TextAdvance/Gui/ProgressOverlay.cs	23	translate	P1	Right click to stop all tasks		右鍵點擊以停止所有工作	
+05198e26a6	TextAdvance/Gui/TabChars.cs	5	preserve	-				
+58ce97e0c9	TextAdvance/Gui/TabChars.cs	9	translate	P1	Auto-enable plugin when you log in with characters:	plugin=插件#glossary	以下列角色登入時自動啟用插件：	
+5a03e5e3ac	TextAdvance/Gui/TabChars.cs	15	translate	P1	Delete	Delete=刪除#Addon:68:0	刪除	
+64de0c9329	TextAdvance/Gui/TabChars.cs	20	translate	P1	Add current character		新增目前角色	
+b9f6612785	TextAdvance/Gui/TabChars.cs	22	preserve	-	@			
+d0db4b66c8	TextAdvance/Gui/TabChars.cs	26	internal-id	-				
+2eb21e15d8	TextAdvance/Gui/TabChars.cs	26	translate	P1	Character name	Character Name=角色名#Addon:14055:0	角色名	
+0e012ff60d	TextAdvance/Gui/TabChars.cs	28	translate	P1	Add		新增	
+52a9a85621	TextAdvance/Gui/TabChars.cs	31	preserve	-				
+f795c60311	TextAdvance/Gui/TabConfig.cs	10	preserve	-				
+54368caee6	TextAdvance/Gui/TabConfig.cs	15	translate	P1	TextAdvance is stopped by these plugins: {0}	plugins=插件#glossary	TextAdvance 已被下列插件停止：{0}	
+ae08f550ce	TextAdvance/Gui/TabConfig.cs	15	preserve	-	,			
+2f4edc2bb0	TextAdvance/Gui/TabConfig.cs	16	translate	P1	Remove all locks	!Remove All=全部取下#Addon:3521:0;!Remove All=全部移除#Addon:4907:0	移除所有鎖定	
+625310a501	TextAdvance/Gui/TabConfig.cs	24	translate	P1	TextAdvance is externally controlled by {0}. All your settings are being ignored.		TextAdvance 目前由 {0} 外部控制。你的所有設定都會被忽略。	
+390e0cf42a	TextAdvance/Gui/TabConfig.cs	25	translate	P1	Cancel external control		取消外部控制	
+9e24ea2805	TextAdvance/Gui/TabConfig.cs	33	translate	P1	Plugin operation	plugin=插件#glossary	插件運作	
+50260a865d	TextAdvance/Gui/TabConfig.cs	36	translate	P1	Enable plugin (non-persistent)	plugin=插件#glossary	啟用插件（不保存）	
+1f4f7eca6c	TextAdvance/Gui/TabConfig.cs	37	translate	P1	Don't auto-disable plugin on logout	plugin=插件#glossary	登出時不自動停用插件	
+d6c376770a	TextAdvance/Gui/TabConfig.cs	38	translate	P1	Enable quest target indicators (global, persistent)	Quest=任務#Addon:12723:0	啟用任務目標標示（全域，會保存）	
+21c72c5b84	TextAdvance/Gui/TabConfig.cs	40	translate	P1	Enable indicators when plugin is disabled	plugin=插件#glossary	插件停用時仍啟用標示	
+da42379627	TextAdvance/Gui/TabConfig.cs	41	translate	P1	Enable finder when plugin is disabled	plugin=插件#glossary	插件停用時仍啟用搜尋器	
+7427bed07b	TextAdvance/Gui/TabConfig.cs	46	translate	P1	You need to have Splatoon plugin installed and enabled for quest target indicators to work	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;plugin=插件#glossary;Quest=任務#Addon:12723:0	需要安裝並啟用 Splatoon 插件，任務目標標示才能運作	
+89aa1bd9e7	TextAdvance/Gui/TabConfig.cs	51	translate	P1	Auto-interact max radius		自動互動最大半徑	
+6a25bae50e	TextAdvance/Gui/TabConfig.cs	52	translate	P1	Lowering this radius may cause issues		降低此半徑可能會造成問題	
+4aea8a9ca1	TextAdvance/Gui/TabConfig.cs	55	translate	P1	Keybinds		按鍵綁定	
+4f08c2d314	TextAdvance/Gui/TabConfig.cs	58	translate	P1	Button to hold to temporarily disable plugin when active:	plugin=插件#glossary	啟用時，按住此按鍵可暫時停用插件：	
+6796f6f720	TextAdvance/Gui/TabConfig.cs	60	internal-id	-				
+38a05518ba	TextAdvance/Gui/TabConfig.cs	61	translate	P1	Button to hold to temporarily enable plugin when inactive:	plugin=插件#glossary	停用時，按住此按鍵可暫時啟用插件：	
+25dc9e20db	TextAdvance/Gui/TabConfig.cs	63	internal-id	-				
+1f0520ca2d	TextAdvance/Gui/TabConfig.cs	66	translate	P1	Functions	!Functions=任務內功能#Addon:10062:0	功能	
+2cd0047106	TextAdvance/Gui/TabConfig.cs	69	translate	P1	Automatic quest accept (QA)	Quest=任務#Addon:12723:0	自動接受任務 (QA)	
+c41117e0fc	TextAdvance/Gui/TabConfig.cs	70	translate	P1	Automatically accepts new quests when talking to quest initiating NPC	NPC=NPC角色#Addon:13149:0	與發布任務的 NPC角色交談時自動接受新任務	
+c27e896e37	TextAdvance/Gui/TabConfig.cs	71	translate	P1	Automatic quest complete (QC)	Quest=任務#Addon:12723:0	自動完成任務 (QC)	
+480a314620	TextAdvance/Gui/TabConfig.cs	72	translate	P1	Automatically completes quests when talking to NPC that completes quest	NPC=NPC角色#Addon:13149:0	與完成任務的 NPC角色交談時自動完成任務	
+4db0d885d5	TextAdvance/Gui/TabConfig.cs	73	translate	P1	Automatic reward pick (RP)	!RP=績點#Addon:9583:0;Reward=報酬#Addon:463:0	自動選擇報酬 (RP)	
+71e9ae1553	TextAdvance/Gui/TabConfig.cs	74	translate	P1	Automatically picks quest completion reward based on simple rules that are configured below	Quest=任務#Addon:12723:0;Reward=報酬#Addon:463:0	依下方設定的簡單規則自動選擇任務完成報酬	
+5b8d6def57	TextAdvance/Gui/TabConfig.cs	75	translate	P1	Automatic talk skip (TS)		自動跳過對話 (TS)	
+b82e9ba624	TextAdvance/Gui/TabConfig.cs	76	translate	P1	Automatically advances most of the subtitles. Some subtitles may only be advanced manually still.	!Some=簡單顯示#Addon:4151:0	自動推進大部分字幕。部分字幕仍可能只能手動推進。	
+29b57ed92f	TextAdvance/Gui/TabConfig.cs	77	translate	P1	Auto-confirm request handins (RH)		自動確認交納委託 (RH)	
+7bb70e8903	TextAdvance/Gui/TabConfig.cs	78	translate	P1	Automatically confirms most of item requests once filled. Some requests may not be automatically confirmed.	!Some=簡單顯示#Addon:4151:0	填好後自動確認大部分物品委託。部分委託可能不會自動確認。	
+9be56ab40a	TextAdvance/Gui/TabConfig.cs	79	translate	P1	Automatic request fill (RF)		自動填入委託 (RF)	
+c761ed44f3	TextAdvance/Gui/TabConfig.cs	80	translate	P1	Automatically fills item request window. Some requests may not be automatically filled.	!Item Request=任務需求#Addon:360:0;!Some=簡單顯示#Addon:4151:0	自動填入物品委託視窗。部分委託可能不會自動填入。	
+6710472748	TextAdvance/Gui/TabConfig.cs	81	translate	P1	Automatic ESC press during cutscene (CS)	Cutscene=過場動畫#Addon:1207:0	過場動畫中自動按下 ESC (CS)	
+756e66a474	TextAdvance/Gui/TabConfig.cs	82	translate	P1	Automatically presses ESC key during cutscene when cutscene is skippable. Does not skips normally unskippable cutscenes.	Cutscene=過場動畫#Addon:1207:0	過場動畫可跳過時，在過場動畫中自動按下 ESC 鍵。不會跳過原本無法跳過的過場動畫。	
+57504aee06	TextAdvance/Gui/TabConfig.cs	83	translate	P1	Automatic cutscene skip confirmation (CC)	Cutscene=過場動畫#Addon:1207:0	自動確認跳過過場動畫 (CC)	
+b7395409ea	TextAdvance/Gui/TabConfig.cs	84	translate	P1	Automatically confirms cutscene skips upon pressing ESC.	Cutscene=過場動畫#Addon:1207:0	按下 ESC 後自動確認跳過過場動畫。	
+2d2137aed0	TextAdvance/Gui/TabConfig.cs	85	translate	P1	Automatic interaction with quest-related object (IN)	Quest=任務#Addon:12723:0	自動與任務相關物件互動 (IN)	
+592fa7e691	TextAdvance/Gui/TabConfig.cs	86	translate	P1	Automatically interacts with nearby quest-related NPCs and objects.	NPCs=NPC角色#Addon:7692:0;Quest=任務#Addon:12723:0	自動與附近任務相關的 NPC角色與物件互動。	
+52109f8947	TextAdvance/Gui/TabConfig.cs	89	translate	P1	Overlay		疊加顯示	glossary: overlay=疊加顯示 (not in the 7.31 sheets)
+daeab5a224	TextAdvance/Gui/TabConfig.cs	92	translate	P1	Enable overlay when plugin is enabled	plugin=插件#glossary	插件啟用時啟用疊加顯示	glossary: overlay=疊加顯示 (not in the 7.31 sheets)
+602de0931a	TextAdvance/Gui/TabConfig.cs	96	translate	P1	Overlay offset		疊加顯示位移	glossary: overlay=疊加顯示 (not in the 7.31 sheets)
+6d9f7c4961	TextAdvance/Gui/TabConfig.cs	100	translate	P1	Notifications	!Notifications=訊息清單#Addon:2760:0;!Notifications=訊息通知#Addon:11116:0	通知	
+535ae24cad	TextAdvance/Gui/TabConfig.cs	103	translate	P1	Disable manual plugin state change notification	plugin=插件#glossary	停用手動變更插件狀態的通知	
+c29616a6e5	TextAdvance/Gui/TabConfig.cs	104	translate	P1	Disable notification upon login if character has auto-enable on		停用角色已開啟自動啟用時的登入通知	
+872fbac649	TextAdvance/Gui/TabConfig.cs	105	translate	P1	Disable reward pick chat notification	Reward=報酬#Addon:463:0	停用選擇報酬的聊天通知	
+3de948db81	TextAdvance/Gui/TabConfig.cs	108	translate	P1	Reward picking order	Reward=報酬#Addon:463:0	報酬選擇順序	
+97697d8a0c	TextAdvance/Gui/TabConfig.cs	111	translate	P1	Please note: precision is not guaranteed. 		請注意：不保證精確。	
+0c2a6416ce	TextAdvance/Gui/TabConfig.cs	112	preserve	-				
+6eaa8d78e9	TextAdvance/Gui/TabConfig.cs	115	translate	P1	Navigation		導航	
+a43255c849	TextAdvance/Gui/TabConfig.cs	118	translate	P1	Enabled		啟用	
+a530b70590	TextAdvance/Gui/TabConfig.cs	119	preserve	-	vnavmesh			plugin InternalName
+54285bc69d	TextAdvance/Gui/TabConfig.cs	120	translate	P1	Auto-interact upon arrival		抵達時自動互動	
+ec0e3515e9	TextAdvance/Gui/TabConfig.cs	122	translate	P1	Use no mount	mount=坐騎#Addon:4964:0	不使用坐騎	
+0d17db3f1d	TextAdvance/Gui/TabConfig.cs	122	translate	P1	Mount roulette	Mount Roulette=隨機坐騎#GeneralAction:9:0	隨機坐騎	
+f4b39ef056	TextAdvance/Gui/TabConfig.cs	122	preserve	-	{0}			
+aa6bbd9755	TextAdvance/Gui/TabConfig.cs	123	internal-id	-				
+38534554b2	TextAdvance/Gui/TabConfig.cs	125	internal-id	-				
+b90df71764	TextAdvance/Gui/TabConfig.cs	125	translate	P1	Search	Search=搜尋#Addon:1942:0	搜尋	
+22e062ff45	TextAdvance/Gui/TabConfig.cs	126	translate	P1	Use no mount	mount=坐騎#Addon:4964:0	不使用坐騎	
+ad58595884	TextAdvance/Gui/TabConfig.cs	127	translate	P1	Mount roulette	Mount Roulette=隨機坐騎#GeneralAction:9:0	隨機坐騎	
+b467e05a5a	TextAdvance/Gui/TabConfig.cs	131	parser	-				
+7863f9267a	TextAdvance/Gui/TabConfig.cs	132	parser	-				
+28a3bb7e76	TextAdvance/Gui/TabConfig.cs	134	preserve	-	{0}			
+7e947df3f6	TextAdvance/Gui/TabConfig.cs	141	translate	P1	Use sprint and peloton if possible	Sprint=衝刺#GeneralAction:4:0;Peloton=速行#Action:7557:0	可能時使用衝刺與速行	
+f3516c98d1	TextAdvance/Gui/TabConfig.cs	142	translate	P1	Print navigation status into chat		在聊天中顯示導航狀態	
+3e15f952e0	TextAdvance/Gui/TabConfig.cs	143	translate	P1	(very experimental) Allow flight		（非常實驗性）允許飛行	
+8d3f11a73a	TextAdvance/Gui/TabDebug.cs	17	translate	P2	IPC test		IPC 測試	
+c8d1337b3d	TextAdvance/Gui/TabDebug.cs	19	preserve	-	IsEnabled {0}\nGetEnableQuestAccept {1}\nGetEnableQuestComplete {2}\nGetEnableRewardPick {3}\nGetEnableCutsceneEsc {4}\nGetEnableCutsceneSkipConfirm {5}\nGetEnableRequestHandin {6}\nGetEnableRequestFill {7}\nGetEnableTalkSkip {8}\nGetEnableAutoInteract {9}\nIsPaused {10}			debug dump of IPC method names
+625042c84b	TextAdvance/Gui/TabDebug.cs	33	translate	P2	External control test		外部控制測試	
+dc338927b7	TextAdvance/Gui/TabDebug.cs	35	preserve	-				
+a3d1026cb8	TextAdvance/Gui/TabDebug.cs	36	preserve	-	EnableAutoInteract			
+bd20111fdd	TextAdvance/Gui/TabDebug.cs	37	preserve	-	EnableCutsceneEsc			
+ec19624428	TextAdvance/Gui/TabDebug.cs	38	preserve	-	EnableCutsceneSkipConfirm			
+7871af9a72	TextAdvance/Gui/TabDebug.cs	39	preserve	-	EnableQuestAccept			
+39477e992a	TextAdvance/Gui/TabDebug.cs	40	preserve	-	EnableQuestComplete			
+41c4879147	TextAdvance/Gui/TabDebug.cs	41	preserve	-	EnableRequestFill			
+4546f1186e	TextAdvance/Gui/TabDebug.cs	42	preserve	-	EnableRequestHandin			
+48062696d9	TextAdvance/Gui/TabDebug.cs	43	preserve	-	EnableRewardPick			
+9ffacdc764	TextAdvance/Gui/TabDebug.cs	44	preserve	-	EnableTalkSkip			
+0ee6c45a58	TextAdvance/Gui/TabDebug.cs	45	translate	P2	Is in external control: {0}		是否處於外部控制：{0}	
+ad61da75d7	TextAdvance/Gui/TabDebug.cs	46	translate	P2	Enable external control (Plugin1)		啟用外部控制 (Plugin1)	
+580c646a9f	TextAdvance/Gui/TabDebug.cs	46	preserve	-	Plugin1			
+0574a984ca	TextAdvance/Gui/TabDebug.cs	47	translate	P2	Enable external control (Plugin2)		啟用外部控制 (Plugin2)	
+ef322e06ae	TextAdvance/Gui/TabDebug.cs	47	preserve	-	Plugin2			
+39f950d43e	TextAdvance/Gui/TabDebug.cs	48	translate	P2	Disable external control (Plugin1)		停用外部控制 (Plugin1)	
+17a27bc752	TextAdvance/Gui/TabDebug.cs	48	preserve	-	Plugin1			
+e4425fbef2	TextAdvance/Gui/TabDebug.cs	49	translate	P2	Disable external control (Plugin2)		停用外部控制 (Plugin2)	
+4fa80b3eca	TextAdvance/Gui/TabDebug.cs	49	preserve	-	Plugin2			
+b3e51a9e4b	TextAdvance/Gui/TabDebug.cs	51	translate	P2	Cutscene	Cutscene=過場動畫#Addon:1207:0	過場動畫	
+ababed2f45	TextAdvance/Gui/TabDebug.cs	55	translate	P2	Request		委託	
+2a965d5cba	TextAdvance/Gui/TabDebug.cs	57	internal-id	-	Request			addon name
+fdddc9789b	TextAdvance/Gui/TabDebug.cs	59	preserve	-	{0}			
+aa0543ff2e	TextAdvance/Gui/TabDebug.cs	62	translate	P2	Install hook		安裝 hook	
+633dd4ca01	TextAdvance/Gui/TabDebug.cs	63	translate	P2	UnInstall hook		解除安裝 hook	
+0e276f9690	TextAdvance/Gui/TabDebug.cs	64	translate	P2	Antistuck		防卡住	
+5848a26c66	TextAdvance/Gui/TabDebug.cs	66	preserve	-	Last position: {0}\nLast update: {1} ({2} ms ago)\nIsRunning: {3}\nAnimation locked: {4} / {5}			debug dump of internal fields
+2278ebb300	TextAdvance/Gui/TabDebug.cs	73	translate	P2	Quest markers	Quest=任務#Addon:12723:0	任務標記	
+72df4ffb25	TextAdvance/Gui/TabDebug.cs	83	preserve	-	{0} / {1} / {2}			
+f58ea3715f	TextAdvance/Gui/TabDebug.cs	87	translate	P2	copy target descriptor		複製目標描述	
+c31f1f7df6	TextAdvance/Gui/TabDebug.cs	91	translate	P2	Auto interact		自動互動	
+3a3f68756b	TextAdvance/Gui/TabDebug.cs	93	translate	P2	Target: {0}		目標：{0}	
+bbcf3ac3c5	TextAdvance/Gui/TabDebug.cs	94	translate	P2	Auto interacted objects: {0}		已自動互動的物件：{0}	
+19ba112e5b	TextAdvance/Gui/TabDebug.cs	94	preserve	-	\n			
+bea64fa7b8	TextAdvance/Gui/TabDebug.cs	96	translate	P2	Quests	Quests=任務#Addon:454:0	任務	
+321794f42e	TextAdvance/Gui/TabDebug.cs	98	preserve	-	{0}			
+0822d4988d	TextAdvance/Gui/TabDebug.cs	98	preserve	-	\n			
+9465090a31	TextAdvance/Gui/TabDebug.cs	100	translate	P2	Reward pick	Reward=報酬#Addon:463:0	選擇報酬	
+85674f96ff	TextAdvance/Gui/TabDebug.cs	102	preserve	-	JournalResult			
+e3c1c9861a	TextAdvance/Gui/TabDebug.cs	106	translate	P2	Rewards: \n{0}	Rewards=報酬#Addon:11429:0	報酬：\n{0}	
+bc263f09e1	TextAdvance/Gui/TabDebug.cs	106	preserve	-	ID:{0} / Icon:{1} / Amount:{2} / Name:{3} 	ID=編號#Addon:1897:0		debug data dump
+87da15ce04	TextAdvance/Gui/TabDebug.cs	106	preserve	-	\n			
+6f44ef1f1c	TextAdvance/Gui/TabDebug.cs	109	preserve	-	{0}			
+29f26321fd	TextAdvance/Gui/TabDebug.cs	114	translate	P2	Stress test		壓力測試	
+a12488eb52	TextAdvance/Gui/TabDebug.cs	125	translate	P2	Task {0}/{1}		工作 {0}/{1}	
+1089ee1b50	TextAdvance/Gui/TabDebug.cs	127	translate	P2	Stop stress test		停止壓力測試	
+e9f5435764	TextAdvance/Gui/TabSplatoon.cs	7	translate	P1	These functions require Splatoon plugin installed and enabled.	plugin=插件#glossary	這些功能需要安裝並啟用 Splatoon 插件。	
+13c4654962	TextAdvance/Gui/TabSplatoon.cs	8	parser	-	Splatoon			
+dc3d27be07	TextAdvance/Gui/TabSplatoon.cs	12	translate	P1	You have Splatoon v{0} installed and enabled.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你已安裝並啟用 Splatoon v{0}。	
+51e411aaab	TextAdvance/Gui/TabSplatoon.cs	16	translate	P1	You have Splatoon v{0} installed but not enabled.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你已安裝 Splatoon v{0}，但尚未啟用。	
+3ac6de1668	TextAdvance/Gui/TabSplatoon.cs	21	translate	P1	You do not have Splatoon installed.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你尚未安裝 Splatoon。	
+65a5f5819c	TextAdvance/Gui/TabSplatoon.cs	22	translate	P1	Get Splatoon		取得 Splatoon	
+487117d179	TextAdvance/Gui/TabSplatoon.cs	22	preserve	-	https://puni.sh/plugin/Splatoon			
+b9c41ab5ff	TextAdvance/Gui/TabSplatoon.cs	24	translate	P1	Display quest target indicators	Quest=任務#Addon:12723:0	顯示任務目標標示	
+b6a9bafab0	TextAdvance/Gui/TabSplatoon.cs	25	translate	P1	Quest target indicator color	Quest=任務#Addon:12723:0	任務目標標示顏色	
+7f978ae401	TextAdvance/Gui/TabSplatoon.cs	26	translate	P1	Quest target indicator tether	Quest=任務#Addon:12723:0	任務目標標示連線	
+0ada9498cd	TextAdvance/Gui/TabSplatoon.cs	28	translate	P1	Quest target indicator thickness	Quest=任務#Addon:12723:0	任務目標標示粗細	
+10647b93ea	TextAdvance/Gui/TabSplatoon.cs	30	translate	P1	Enable event object finder		啟用事件物件搜尋器	
+5e085f523d	TextAdvance/Gui/TabSplatoon.cs	31	translate	P1	Enable event NPC finder	NPC=NPC角色#Addon:13149:0	啟用事件 NPC角色搜尋器	
+1fa611c65e	TextAdvance/Gui/TabSplatoon.cs	33	translate	P1	Display only while holding key		僅在按住按鍵時顯示	
+c7c27fcee0	TextAdvance/Gui/TabTerritory.cs	12	translate	P1	Global enable overrides local settings		全域啟用優先於區域設定	
+94fa562c94	TextAdvance/Gui/TabTerritory.cs	13	translate	P1	If this checkbox is checked, when enabling plugin with /at command per area settings will become irrelevant 	plugin=插件#glossary	若勾選此項，使用 /at 指令啟用插件時，各區域設定將不再適用，	
+d420f522d4	TextAdvance/Gui/TabTerritory.cs	14	translate	P1	and global settings will be used.\nOtherwise per area settings will always be used, regardless of plugin's global state.	plugin=插件#glossary	改用全域設定。\n否則無論插件的全域狀態為何，一律使用各區域設定。	
+f53056f663	TextAdvance/Gui/TabTerritory.cs	15	translate	P1	Current plugin state: globally 	plugin=插件#glossary	目前插件狀態：全域 	
+a88e9a87e7	TextAdvance/Gui/TabTerritory.cs	17	translate	P1	enabled		已啟用	
+9c4046dc8a	TextAdvance/Gui/TabTerritory.cs	17	translate	P1	disabled		已停用	
+4dddd057ca	TextAdvance/Gui/TabTerritory.cs	19	translate	P1	, locally 		，區域 	
+222739872b	TextAdvance/Gui/TabTerritory.cs	21	translate	P1	enabled		已啟用	
+42c2f466ee	TextAdvance/Gui/TabTerritory.cs	21	translate	P1	disabled		已停用	
+1ed862aec0	TextAdvance/Gui/TabTerritory.cs	23	internal-id	-				
+e744a87469	TextAdvance/Gui/TabTerritory.cs	23	translate	P1	Select an area...		選擇區域...	
+60f539abe4	TextAdvance/Gui/TabTerritory.cs	26	internal-id	-				
+21bc20f180	TextAdvance/Gui/TabTerritory.cs	26	translate	P1	Filter	!Filter=進行篩選#Addon:13125:0	篩選	
+d3f2889584	TextAdvance/Gui/TabTerritory.cs	28	translate	P1	Only modified		只顯示已修改	
+a2028f4cf3	TextAdvance/Gui/TabTerritory.cs	29	translate	P1	Current: {0}		目前：{0}	
+b851a48539	TextAdvance/Gui/TabTerritory.cs	53	translate	P1	Remove custom settings		移除自訂設定	
+4b2a100a62	TextAdvance/Gui/TabTerritory.cs	57	translate	P1	Automatic quest accept	Quest=任務#Addon:12723:0	自動接受任務	
+41a9dfbebc	TextAdvance/Gui/TabTerritory.cs	58	translate	P1	Automatic quest complete	Quest=任務#Addon:12723:0	自動完成任務	
+848f722f10	TextAdvance/Gui/TabTerritory.cs	59	translate	P1	Automatic reward pick (RP) (BETA)	!RP=績點#Addon:9583:0;Reward=報酬#Addon:463:0	自動選擇報酬 (RP) (BETA)	
+2179e2a567	TextAdvance/Gui/TabTerritory.cs	60	translate	P1	Automatic talk skip		自動跳過對話	
+c27571e51b	TextAdvance/Gui/TabTerritory.cs	61	translate	P1	Semi-automatic request handin		半自動交納委託	
+a19386bcec	TextAdvance/Gui/TabTerritory.cs	62	translate	P1	Automatic request fill (RF) (NEW!)		自動填入委託 (RF) (NEW!)	
+2d051f15bf	TextAdvance/Gui/TabTerritory.cs	63	translate	P1	Automatic ESC press during cutscene	Cutscene=過場動畫#Addon:1207:0	過場動畫中自動按下 ESC	
+021d699a77	TextAdvance/Gui/TabTerritory.cs	64	translate	P1	Automatic cutscene skip confirmation	Cutscene=過場動畫#Addon:1207:0	自動確認跳過過場動畫	
+7421b68016	TextAdvance/Gui/TabTerritory.cs	65	translate	P1	Automatic interaction with quest-related object (IN)	Quest=任務#Addon:12723:0	自動與任務相關物件互動 (IN)	
+0e598895c9	TextAdvance/Gui/TabTerritory.cs	66	translate	P1	Automatically interacts with nearby quest-related NPCs and objects.	NPCs=NPC角色#Addon:7692:0;Quest=任務#Addon:12723:0	自動與附近任務相關的 NPC角色與物件互動。	
+7c860d1348	TextAdvance/Gui/TabTerritory.cs	68	translate	P1	Display quest target indicators	Quest=任務#Addon:12723:0	顯示任務目標標示	
+983089e9a1	TextAdvance/Gui/TabTerritory.cs	69	translate	P1	Quest target indicator color	Quest=任務#Addon:12723:0	任務目標標示顏色	
+a4acdd0b7b	TextAdvance/Gui/TabTerritory.cs	70	translate	P1	Quest target indicator tether	Quest=任務#Addon:12723:0	任務目標標示連線	
+4f170819a8	TextAdvance/Gui/TabTerritory.cs	72	translate	P1	Quest target indicator thickness	Quest=任務#Addon:12723:0	任務目標標示粗細	
+303db1b61d	TextAdvance/Gui/TabTerritory.cs	76	translate	P1	No custom settings are present for this area.		此區域沒有自訂設定。	
+d6a1f1c1ed	TextAdvance/Gui/TabTerritory.cs	77	translate	P1	Create custom settings		建立自訂設定	
+388bd3e9fc	TextAdvance/Gui/WaitOverlay.cs	8	preserve	-	TAWaitOverlay			
+3078aabbc6	TextAdvance/Gui/WaitOverlay.cs	41	internal-id	-	Waitoverlay1			ImGui ID
+452de67234	TextAdvance/Gui/WaitOverlay.cs	41	translate	P1	Filling in request.		正在填入委託。	
+7fb70881ca	TextAdvance/Gui/WaitOverlay.cs	42	internal-id	-	Waitoverlay2			ImGui ID
+1ec9eb88a3	TextAdvance/Gui/WaitOverlay.cs	42	translate	P1	This can take couple seconds. If this process is stuck, please click the button below.		這可能需要幾秒鐘。如果此流程卡住，請點擊下方按鈕。	
+ca0f8ffb03	TextAdvance/Gui/WaitOverlay.cs	43	preserve	-				
+89430d46d9	TextAdvance/Gui/WaitOverlay.cs	45	internal-id	-	Waitoverlay4			ImGui ID
+ea8ccee676	TextAdvance/Gui/WaitOverlay.cs	45	preserve	-	{0:D2}:{1:D2}			
+b3e2ad44bf	TextAdvance/Gui/WaitOverlay.cs	46	preserve	-				
+b5e5a13c4a	TextAdvance/Gui/WaitOverlay.cs	47	preserve	-				
+cc1437ccb0	TextAdvance/Gui/WaitOverlay.cs	48	internal-id	-	Waitoverlay3			ImGui ID
+d025121011	TextAdvance/Gui/WaitOverlay.cs	50	translate	P1	Cancel	Cancel=取消#Addon:2:0	取消	
+ccfd048f52	TextAdvance/Lang.cs	5	parser	-	Accept			game-text matcher
+7a87cb3f1c	TextAdvance/Lang.cs	5	parser	-	接受			game-text matcher
+8abec86b50	TextAdvance/Lang.cs	5	parser	-	Annehmen			game-text matcher
+9f1e0422f9	TextAdvance/Lang.cs	5	parser	-	Accepter			game-text matcher
+c503ea95eb	TextAdvance/Lang.cs	5	parser	-	受注			game-text matcher
+7b1d566041	TextAdvance/Lang.cs	5	parser	-	수락			game-text matcher
+e0d6651f8f	TextAdvance/Lang.cs	6	parser	-	Skip cutscene?			game-text matcher
+4fdec10505	TextAdvance/Lang.cs	6	parser	-	要跳过这段过场动画吗？			game-text matcher
+848578f679	TextAdvance/Lang.cs	6	parser	-	要跳過這段過場動畫嗎？			game-text matcher
+a1b10c0a2d	TextAdvance/Lang.cs	6	parser	-	Videosequenz überspringen?			game-text matcher
+326e086b49	TextAdvance/Lang.cs	6	parser	-	Passer la scène cinématique ?			game-text matcher
+4b06356022	TextAdvance/Lang.cs	6	parser	-	このカットシーンをスキップしますか？			game-text matcher
+18bc33b7b9	TextAdvance/Lang.cs	6	parser	-	영상을 건너뛰시겠습니까?			game-text matcher
+087c18cc3e	TextAdvance/Lang.cs	7	preserve	-	Yes.			
+f4d0a4d8a1	TextAdvance/Lang.cs	7	preserve	-	是			
+ce6259ef10	TextAdvance/Lang.cs	7	parser	-	Ja			game-text matcher
+f3d9454ede	TextAdvance/Lang.cs	7	parser	-	Oui			game-text matcher
+65868c694f	TextAdvance/Lang.cs	7	parser	-	はい			game-text matcher
+6fa0beb19b	TextAdvance/Lang.cs	7	preserve	-	예			
+32e43be984	TextAdvance/Lang.cs	8	parser	-	Complete	Complete=已完成#Addon:453:0;Complete=完成#Addon:472:0;Complete=圓滿達成#Addon:3930:0;Complete=結束#Addon:6167:0;Complete=已達成#Addon:8909:0;Complete=達成#Addon:12441:0		game-text matcher
+378d359a06	TextAdvance/Lang.cs	8	parser	-	完成			game-text matcher
+04f29f8d65	TextAdvance/Lang.cs	8	parser	-	Abschließen			game-text matcher
+63886370ca	TextAdvance/Lang.cs	8	parser	-	Accepter			game-text matcher
+2238bef0c9	TextAdvance/Lang.cs	8	parser	-	コンプリート			game-text matcher
+c6319e50a0	TextAdvance/Lang.cs	8	parser	-	완료			game-text matcher
+1573e2e4af	TextAdvance/Lang.cs	15	parser	-	aiming			game-text matcher
+7e5b5c472f	TextAdvance/Lang.cs	15	parser	-	유격대			game-text matcher
+1c6b716136	TextAdvance/Lang.cs	16	parser	-	striking			game-text matcher
+e6f3fb20d2	TextAdvance/Lang.cs	16	parser	-	타격대			game-text matcher
+ec9e55e265	TextAdvance/Lang.cs	17	parser	-	healing			game-text matcher
+1789f95ea6	TextAdvance/Lang.cs	17	parser	-	치유사			game-text matcher
+6fbb918dce	TextAdvance/Lang.cs	18	parser	-	slaying			game-text matcher
+9bddc284e0	TextAdvance/Lang.cs	18	parser	-	공격대			game-text matcher
+6991b76e04	TextAdvance/Lang.cs	19	parser	-	casting			game-text matcher
+cd1b887134	TextAdvance/Lang.cs	19	parser	-	마술사			game-text matcher
+becd6db971	TextAdvance/Lang.cs	20	parser	-	fending			game-text matcher
+45d9939060	TextAdvance/Lang.cs	20	parser	-	수호자			game-text matcher
+bc7dbd0f0f	TextAdvance/Lang.cs	21	parser	-	maiming			game-text matcher
+138b89ce8d	TextAdvance/Lang.cs	21	parser	-	유격대			game-text matcher
+b9e6b0552b	TextAdvance/Lang.cs	22	parser	-	scouting			game-text matcher
+5187ba18cd	TextAdvance/Lang.cs	22	parser	-	정찰대			game-text matcher
+3eda081db3	TextAdvance/Memory.cs	8	internal-id	-	48 89 5C 24 ?? 48 89 74 24 ?? 4C 89 4C 24 ?? 55			signature
+58ec27e895	TextAdvance/Memory.cs	20	translate	P0	TextAdvance anti-crash: canvas={0:X16} invalid data detected. Please report to developer.		TextAdvance 防當機：canvas={0:X16} 偵測到無效資料。請回報給開發者。	
+1a07330ee7	TextAdvance/Memory.cs	30	log	-	AtkComponentJournalCanvas_ReceiveEventDetour: Canvas ptr: {0:X16}			
+54caeab735	TextAdvance/Memory.cs	35	log	-	AtkComponentJournalCanvas_ReceiveEventDetour: {0:X16}, {1}, {2}, {3:X16} ({4}, {5}, {6}), {7:X16}			
+4599c40597	TextAdvance/Native.cs	23	preserve	-	user32.dll			
+9dac87f80e	TextAdvance/Native.cs	26	preserve	-	user32.dll			
+817652f48c	TextAdvance/Native.cs	29	preserve	-	user32.dll			
+0c08503f9c	TextAdvance/Native.cs	41	preserve	-	user32.dll			
+ebbe7da0f7	TextAdvance/Native.cs	56	internal-id	-	FFXIVGAME			window class name
+a0bc0bd556	TextAdvance/Navmesh/MoveManager.cs	26	log	-	[MoveManager] {0}			
+95f0ee54d8	TextAdvance/Navmesh/MoveManager.cs	29	preserve	-	[TextAdvance] {0}			
+812f27e79c	TextAdvance/Navmesh/MoveManager.cs	38	translate	P0	Flag is not set		尚未設定旗標	glossary: flag=旗標 (map flag marker; not in the 7.31 sheets)
+03cd3335d6	TextAdvance/Navmesh/MoveManager.cs	43	translate	P0	Flag is in different zone than current		旗標位於與目前不同的區域	glossary: flag=旗標 (map flag marker; not in the 7.31 sheets)
+b43b1b704f	TextAdvance/Navmesh/MoveManager.cs	64	translate	P0	Failed to move to flag		移動到旗標失敗	glossary: flag=旗標 (map flag marker; not in the 7.31 sheets)
+5cad55bac5	TextAdvance/Navmesh/MoveManager.cs	68	log	-	Nav to flag {0:F1}, {1} corrections			
+b0bc61b345	TextAdvance/Navmesh/MoveManager.cs	90	translate	P0	Failed to move to 2d point		移動到 2D 座標點失敗	
+a2eecbc040	TextAdvance/Navmesh/MoveManager.cs	95	log	-	Nav to 2d point {0:F1}, {1} corrections, distance={2:F1}			
+282565a2d6	TextAdvance/Navmesh/MoveManager.cs	100	log	-	Nav to 3d point {0:F1}, distance={1:F1}			
+73abcdfe1b	TextAdvance/Navmesh/MoveManager.cs	107	preserve	-	WarnMTQ			
+014d7363fe	TextAdvance/Navmesh/MoveManager.cs	115	log	-	Precise nav: {0}/{1:X8}			
+645a9d05ba	TextAdvance/Navmesh/MoveManager.cs	126	log	-	Non-precise nav: {0:F1}			
+434a629ae6	TextAdvance/Navmesh/MoveManager.cs	188	internal-id	-	Jump	Jump=跳躍#GeneralAction:2:0		EzThrottler key
+68dfe068a5	TextAdvance/Navmesh/MoveManager.cs	189	preserve	-	"/generalaction ""{0}"""			
+fe3212bfde	TextAdvance/Navmesh/MoveManager.cs	191	internal-id	-	Jump	Jump=跳躍#GeneralAction:2:0		EzThrottler key
+511444942e	TextAdvance/Navmesh/MoveManager.cs	193	preserve	-	"/generalaction ""{0}"""			
+3ab335126e	TextAdvance/Navmesh/MoveManager.cs	213	preserve	-	CheckMount			
+9c084285ad	TextAdvance/Navmesh/MoveManager.cs	215	preserve	-	CheckMount			
+6714461cd6	TextAdvance/Navmesh/MoveManager.cs	221	parser	-				
+043437de9c	TextAdvance/Navmesh/MoveManager.cs	225	log	-	Mount {0} is not unlocked. Randomly selecting {1}.			
+4772fe98fe	TextAdvance/Navmesh/MoveManager.cs	230	log	-	No unlocked mounts found			
+1937c8d366	TextAdvance/Navmesh/MoveManager.cs	234	preserve	-	SummonMount			
+c87ab593d4	TextAdvance/Navmesh/MoveManager.cs	236	preserve	-	"/mount ""{0}"""			
+1603aa5f35	TextAdvance/Navmesh/MoveManager.cs	290	log	-	Correction to MTQ object: {0}/{1:X8}			
+98d7c5d700	TextAdvance/Navmesh/MoveManager.cs	303	log	-	Correction to non-MTQ object: {0}/{1:X8}			
+a08392d37a	TextAdvance/Navmesh/MoveManager.cs	313	preserve	-	RequeueMoveTo			
+386e094c9f	TextAdvance/Navmesh/MoveManager.cs	318	log	-	Stuck, rebuilding path ({0}/5)			
+101d1377f0	TextAdvance/Navmesh/MoveManager.cs	324	translate	P0	Stuck, move manually		卡住了，請手動移動	
+ced10bf7ea	TextAdvance/Navmesh/MoveManager.cs	333	preserve	-	CastSprintPeloton			
+69ffcb3713	TextAdvance/Navmesh/MoveManager.cs	335	preserve	-	"/action ""{0}"""			
+92894ae1da	TextAdvance/Navmesh/MoveManager.cs	340	preserve	-	CastSprintPeloton			
+ec0eb488b1	TextAdvance/Navmesh/MoveManager.cs	342	preserve	-	"/action ""{0}"""			
+35328942bd	TextAdvance/Navmesh/MoveManager.cs	350	log	-	Stopped by 2D distance			
+2b767b414b	TextAdvance/Navmesh/MoveManager.cs	374	preserve	-	SetTarget			
+a5315ba1d2	TextAdvance/Navmesh/MoveManager.cs	390	log	-	Special adjustment: Entrance to the Solar at The Waking Sands			
+ccef26285f	TextAdvance/Navmesh/MoveManager.cs	397	log	-	Special adjustment: Exit to the Waking Sands at The Waking Sands			
+900af84db4	TextAdvance/Navmesh/MoveManager.cs	407	log	-	Special adjustment: Exit to the Rising Stones at The Rising Stones			
+ada4d1c3bf	TextAdvance/Navmesh/MoveManager.cs	414	log	-	Special adjustment: Entrance to the Solar at The Rising Stones			
+069ad458f0	TextAdvance/Navmesh/NavmeshManager.cs	6	preserve	-	Nav.%m			
+712dd181ce	TextAdvance/Navmesh/NavmeshManager.cs	7	preserve	-	Nav.%m			
+e4517ee502	TextAdvance/Navmesh/NavmeshManager.cs	8	preserve	-	Nav.%m			
+23464b0106	TextAdvance/Navmesh/NavmeshManager.cs	9	preserve	-	Nav.%m			
+ef2c255884	TextAdvance/Navmesh/NavmeshManager.cs	13	preserve	-	Nav.%m			
+c0bccf849f	TextAdvance/Navmesh/NavmeshManager.cs	15	preserve	-	SimpleMove.%m			
+215bf07a5f	TextAdvance/Navmesh/NavmeshManager.cs	16	preserve	-	SimpleMove.%m			
+1ddb7b2518	TextAdvance/Navmesh/NavmeshManager.cs	18	preserve	-	Path.%m			
+d876662a4c	TextAdvance/Navmesh/NavmeshManager.cs	19	preserve	-	Path.%m			
+f6e898a644	TextAdvance/Navmesh/NavmeshManager.cs	24	preserve	-	Query.Mesh.%m			
+5f851d6a70	TextAdvance/Navmesh/NavmeshManager.cs	28	preserve	-	Query.Mesh.%m			
+2322678183	TextAdvance/Navmesh/NavmeshManager.cs	32	preserve	-	vnavmesh			
+2b7c7abfcf	TextAdvance/ObjectDescriptor.cs	39	preserve	-	new({0}, {1}, ObjectKind.{2}, new({3:F1}f, {4:F1}f, {5:F1}f)), //{6} at {7}\n			C# constructor code copied to clipboard
+6d6261980b	TextAdvance/ObjectQuestID.cs	49	preserve	-	[DataID: {0}, QuestState: {1}]			ToString debug format
+f030bd60e3	TextAdvance/ObjectQuestID.cs	49	preserve	-	,			
+923543abf6	TextAdvance/Services/IPCTester.cs	52	preserve	-	TextAdvance			
+9ed0fcbefa	TextAdvance/Services/TeleporterIPC.cs	10	preserve	-	Teleport			
+718f936e89	TextAdvance/SplatoonHandler.cs	14	parser	-	Destination	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0		game-text matcher
+07d4fbcc46	TextAdvance/SplatoonHandler.cs	14	parser	-	指定地点			game-text matcher
+dedf66ea6b	TextAdvance/SplatoonHandler.cs	14	parser	-	Zielort			game-text matcher
+8ffac26081	TextAdvance/TextAdvance.cs	34	preserve	-	TextAdvance.StopRequests			
+6dc64f33c3	TextAdvance/TextAdvance.cs	41	preserve	-	TextAdvance			
+e75bdfddae	TextAdvance/TextAdvance.cs	45	preserve	-	/at			
+f4be490a0a	TextAdvance/TextAdvance.cs	66	preserve	-	/at			
+d9dd00c3af	TextAdvance/TextAdvance.cs	69	translate	P0	toggles TextAdvance plugin.\\n/at y|yes|e|enable - turns on TextAdvance.\n/at n|no|d|disable - turns off TextAdvance.\n/at c|config|s|settings - opens TextAdvance settings.\n/at g - toggles visual quest target markers\n/at mtq - move to the first available quest location, if present (requires navmesh integration to be enabled)\n/at mtqstop - cancel all pending movement tasks\n/at mtf - move to flag	plugin=插件#glossary;!The First=第一世界#PlaceName:3701:0;!Cancel All=全部取消#Addon:8536:0;Quest=任務#Addon:12723:0	切換 TextAdvance 插件。\\n/at y|yes|e|enable - 開啟 TextAdvance。\n/at n|no|d|disable - 關閉 TextAdvance。\n/at c|config|s|settings - 開啟 TextAdvance 設定。\n/at g - 切換任務目標視覺標記\n/at mtq - 移動到第一個可用的任務地點，如果有的話（需要啟用 navmesh 整合）\n/at mtqstop - 取消所有待處理的移動工作\n/at mtf - 移動到旗標	glossary: flag=旗標 (map flag marker; not in the 7.31 sheets); the source's literal \\n is kept
+9aa816c79f	TextAdvance/TextAdvance.cs	77	preserve	-	\n			
+b256ca4da3	TextAdvance/TextAdvance.cs	87	preserve	-	{0} | {1}{2}			
+e6d8e4bdaa	TextAdvance/TextAdvance.cs	87	preserve	-	 ({0})			
+eef4a384e5	TextAdvance/TextAdvance.cs	106	log	-	IPC error: {0}			
+9e2fea279e	TextAdvance/TextAdvance.cs	119	preserve	-	FadeMiddle			
+928c5676aa	TextAdvance/TextAdvance.cs	141	preserve	-	test			
+a1df8af8ae	TextAdvance/TextAdvance.cs	149	log	-	{0}\n{1}			
+0698b6e34f	TextAdvance/TextAdvance.cs	149	log	-				
+9e1936f329	TextAdvance/TextAdvance.cs	153	preserve	-	s			
+fba4fd3a8a	TextAdvance/TextAdvance.cs	153	preserve	-	settings			command argument
+515ee5f998	TextAdvance/TextAdvance.cs	153	preserve	-	c			
+2491da3937	TextAdvance/TextAdvance.cs	153	preserve	-	config			command argument
+49d34b35c4	TextAdvance/TextAdvance.cs	157	preserve	-	g			
+583d6a3055	TextAdvance/TextAdvance.cs	157	preserve	-	gui			command argument
+327e3ee62e	TextAdvance/TextAdvance.cs	162	translate	P0	Quest target indicators enabled	Quest=任務#Addon:12723:0	已啟用任務目標標示	
+368f46c012	TextAdvance/TextAdvance.cs	166	translate	P0	Quest target indicators disabled	Quest=任務#Addon:12723:0	已停用任務目標標示	
+999191b360	TextAdvance/TextAdvance.cs	169	preserve	-	mtq			command argument
+a6e4b9766f	TextAdvance/TextAdvance.cs	173	preserve	-	mtf			command argument
+44284097dc	TextAdvance/TextAdvance.cs	177	preserve	-	mtqstop			command argument
+08ae0e06a5	TextAdvance/TextAdvance.cs	182	preserve	-	d			
+587eb28414	TextAdvance/TextAdvance.cs	188	preserve	-	enable			command argument
+bff75910d6	TextAdvance/TextAdvance.cs	188	preserve	-	e			
+dd8f1c6334	TextAdvance/TextAdvance.cs	188	preserve	-	yes			command argument
+2788244032	TextAdvance/TextAdvance.cs	188	preserve	-	y			
+94de9786f6	TextAdvance/TextAdvance.cs	188	preserve	-	disable			command argument
+af97cd054c	TextAdvance/TextAdvance.cs	188	preserve	-	d			
+288b588884	TextAdvance/TextAdvance.cs	188	preserve	-	no			command argument
+9620fcca17	TextAdvance/TextAdvance.cs	188	preserve	-	n			
+c68bfa74d8	TextAdvance/TextAdvance.cs	191	translate	P0	Auto advance 		自動推進	
+06d7ce1c10	TextAdvance/TextAdvance.cs	191	translate	P0	globally enabled		已全域啟用	
+be50c75563	TextAdvance/TextAdvance.cs	191	translate	P0	disabled (except custom territories)		已停用（自訂區域除外）	
+5894b96db0	TextAdvance/TextAdvance.cs	230	parser	-	@			
+5d2ab757e1	TextAdvance/TextAdvance.cs	235	translate	P0	Auto text advance has been automatically enabled on this character		已在此角色上自動啟用自動推進文字	
+bf92c20497	TextAdvance/TextAdvance.cs	280	log	-				
+80691c8721	TextAdvance/TextAdvance.cs	285	preserve	-				
+daa8d69935	TextAdvance/TextAdvance.json	5	hardcoded	P0	Quest speedrunning assistance tool. Automatically skips subtitle boxes and confirms cutscene skipping	Quest=任務#Addon:12723:0;!Cutscene Skipping=過場動畫設定#Addon:7548:0;Cutscene=過場動畫#Addon:1207:0	任務速通輔助工具。自動跳過字幕框並確認跳過過場動畫	
+c4706e9307	TextAdvance/Utils.cs	21	preserve	-	SplatoonCheck			
+1ffa32fe09	TextAdvance/Utils.cs	23	parser	-	Splatoon			
+41b13991fa	TextAdvance/Utils.cs	23	preserve	-	Splatoon.IsLoaded			
+654a99ee16	TextAdvance/Utils.cs	32	preserve	-				
+5756e76762	TextAdvance/Utils.cs	73	log	-	Marker {0} is MSQXZ			
+fd71c45f5f	TextAdvance/Utils.cs	76	log	-	Trying to pathfind			
+22f67ea85a	TextAdvance/Utils.cs	80	log	-	Direct path found			
+30ab443698	TextAdvance/Utils.cs	85	log	-	Direct path NOT found			
+754de6a538	TextAdvance/Utils.cs	98	log	-	Trying point on floor: result = {0}			
+733e253d75	TextAdvance/Utils.cs	100	log	-	Trying nearest point: result = {0}			
+cce642eded	TextAdvance/Utils.cs	110	translate	P0	Pathfinding took {0}ms > 3000, discarding		尋路耗時 {0}ms > 3000，已捨棄	
+850ba7a67f	TextAdvance/Utils.cs	145	preserve	-	AutoInteract			
+94a5ae4f03	TextAdvance/Utils.cs	146	preserve	-	AutoInteract			
+b7f4d2d0c5	TextAdvance/Utils.cs	147	preserve	-	AutoInteract			

@@ -2,7 +2,7 @@
 		"Author": "NightmareXIV",
 		"Name": "TextAdvance",
 		"InternalName": "TextAdvance",
-		"Punchline": "Quest speedrunning assistance tool. Automatically skips subtitle boxes and confirms cutscene skipping",
+		"Punchline": "任務速通輔助工具。自動跳過字幕框並確認跳過過場動畫",
 		"Description": "",
 		"ApplicableVersion": "any",
 		"RepoUrl": "https://github.com/NightmareXIV/TextAdvance",

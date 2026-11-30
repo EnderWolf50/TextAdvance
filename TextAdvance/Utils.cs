@@ -107,7 +107,7 @@ public static unsafe class Utils
             }
             if (Environment.TickCount64 - time > 3000)
             {
-                DuoLog.Error($"Pathfinding took {Environment.TickCount64 - time}ms > 3000, discarding");
+                DuoLog.Error(Loc.F("Pathfinding took {0}ms > 3000, discarding", Environment.TickCount64 - time));
             }
             else
             {

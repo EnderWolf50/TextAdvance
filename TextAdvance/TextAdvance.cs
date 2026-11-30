@@ -46,12 +46,14 @@ public unsafe class TextAdvance : IDalamudPlugin
         Safe(ExecSkipTalk.Shutdown);
         Safe(ExecPickReward.Shutdown);
         ECommonsMain.Dispose();
+        Loc.Dispose();
         P = null;
     }
 
     public TextAdvance(IDalamudPluginInterface pluginInterface)
     {
         P = this;
+        Loc.Init(pluginInterface);
         ECommonsMain.Init(pluginInterface, this, Module.SplatoonAPI);
         new TickScheduler(delegate
         {
@@ -64,7 +66,7 @@ public unsafe class TextAdvance : IDalamudPlugin
             Svc.Commands.AddHandler("/at", new CommandInfo(this.HandleCommand)
             {
                 ShowInHelp = true,
-                HelpMessage = """
+                HelpMessage = Loc.T("""
                 toggles TextAdvance plugin.\n/at y|yes|e|enable - turns on TextAdvance.
                 /at n|no|d|disable - turns off TextAdvance.
                 /at c|config|s|settings - opens TextAdvance settings.
@@ -72,7 +74,7 @@ public unsafe class TextAdvance : IDalamudPlugin
                 /at mtq - move to the first available quest location, if present (requires navmesh integration to be enabled)
                 /at mtqstop - cancel all pending movement tasks
                 /at mtf - move to flag
-                """
+                """.ReplaceLineEndings("\n"))
             });
             if (Svc.ClientState.IsLoggedIn)
             {
@@ -157,11 +159,11 @@ public unsafe class TextAdvance : IDalamudPlugin
             this.Config.QTIEnabled = !this.Config.QTIEnabled;
             if (this.Config.QTIEnabled)
             {
-                Notify.Info($"Quest target indicators enabled");
+                Notify.Info(Loc.T("Quest target indicators enabled"));
             }
             else
             {
-                Notify.Info($"Quest target indicators disabled");
+                Notify.Info(Loc.T("Quest target indicators disabled"));
             }
         }
         else if (arguments.EqualsIgnoreCaseAny("mtq"))
@@ -186,7 +188,7 @@ public unsafe class TextAdvance : IDalamudPlugin
             this.Enabled = arguments.EqualsIgnoreCaseAny("enable", "e", "yes", "y") || (!arguments.EqualsIgnoreCaseAny("disable", "d", "no", "n") && !this.Enabled);
             if (!C.NotifyDisableManualState)
             {
-                Svc.Toasts.ShowQuest("Auto advance " + (this.Enabled ? "globally enabled" : "disabled (except custom territories)"),
+                Svc.Toasts.ShowQuest(Loc.T("Auto advance ") + (this.Enabled ? Loc.T("globally enabled") : Loc.T("disabled (except custom territories)")),
                     new QuestToastOptions() { PlaySound = true, DisplayCheckmark = true });
             }
         }
@@ -230,7 +232,7 @@ public unsafe class TextAdvance : IDalamudPlugin
                     this.Enabled = true;
                     if (!C.NotifyDisableOnLogin)
                     {
-                        Notify.Success("Auto text advance has been automatically enabled on this character");
+                        Notify.Success(Loc.T("Auto text advance has been automatically enabled on this character"));
                     }
                 }
             }

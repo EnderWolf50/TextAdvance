@@ -14,7 +14,7 @@ internal static unsafe class TabDebug
     private static TaskManager TestTaskManager;
     internal static void Draw()
     {
-        if (ImGui.CollapsingHeader("IPC test"))
+        if (ImGui.CollapsingHeader(Loc.T("IPC test")))
         {
             ImGuiEx.Text($"""
                 IsEnabled {S.IPCTester.IsEnabled()}
@@ -30,7 +30,7 @@ internal static unsafe class TabDebug
                 IsPaused {S.IPCTester.IsPaused()}
                 """);
         }
-        if (ImGui.CollapsingHeader("External control test"))
+        if (ImGui.CollapsingHeader(Loc.T("External control test")))
         {
             var opts = Ref<ExternalTerritoryConfig>.Get("", () => new());
             ImGuiEx.Checkbox("EnableAutoInteract", ref opts.EnableAutoInteract);
@@ -42,26 +42,26 @@ internal static unsafe class TabDebug
             ImGuiEx.Checkbox("EnableRequestHandin", ref opts.EnableRequestHandin);
             ImGuiEx.Checkbox("EnableRewardPick", ref opts.EnableRewardPick);
             ImGuiEx.Checkbox("EnableTalkSkip", ref opts.EnableTalkSkip);
-            ImGuiEx.Text($"Is in external control: {S.IPCTester.IsInExternalControl()}");
-            if (ImGui.Button("Enable external control (Plugin1)")) DuoLog.Information(S.IPCTester.EnableExternalControl("Plugin1", opts).ToString());
-            if (ImGui.Button("Enable external control (Plugin2)")) DuoLog.Information(S.IPCTester.EnableExternalControl("Plugin2", opts).ToString());
-            if (ImGui.Button("Disable external control (Plugin1)")) DuoLog.Information(S.IPCTester.DisableExternalControl("Plugin1").ToString());
-            if (ImGui.Button("Disable external control (Plugin2)")) DuoLog.Information(S.IPCTester.DisableExternalControl("Plugin2").ToString());
+            ImGuiEx.Text(Loc.F("Is in external control: {0}", S.IPCTester.IsInExternalControl()));
+            if (ImGui.Button(Loc.T("Enable external control (Plugin1)"))) DuoLog.Information(S.IPCTester.EnableExternalControl("Plugin1", opts).ToString());
+            if (ImGui.Button(Loc.T("Enable external control (Plugin2)"))) DuoLog.Information(S.IPCTester.EnableExternalControl("Plugin2", opts).ToString());
+            if (ImGui.Button(Loc.T("Disable external control (Plugin1)"))) DuoLog.Information(S.IPCTester.DisableExternalControl("Plugin1").ToString());
+            if (ImGui.Button(Loc.T("Disable external control (Plugin2)"))) DuoLog.Information(S.IPCTester.DisableExternalControl("Plugin2").ToString());
         }
-        if (ImGui.CollapsingHeader("Cutscene"))
+        if (ImGui.CollapsingHeader(Loc.T("Cutscene")))
         {
 
         }
-        if (ImGui.CollapsingHeader("Request"))
+        if (ImGui.CollapsingHeader(Loc.T("Request")))
         {
             if (TryGetAddonByName<AddonRequest>("Request", out var request) && IsAddonReady((AtkUnitBase*)request))
             {
                 ImGuiEx.Text($"{request->EntryCount}");
             }
         }
-        if (ImGui.Button("Install hook")) Callback.InstallHook();
-        if (ImGui.Button("UnInstall hook")) Callback.UninstallHook();
-        if (ImGui.CollapsingHeader("Antistuck"))
+        if (ImGui.Button(Loc.T("Install hook"))) Callback.InstallHook();
+        if (ImGui.Button(Loc.T("UnInstall hook"))) Callback.UninstallHook();
+        if (ImGui.CollapsingHeader(Loc.T("Antistuck")))
         {
             ImGuiEx.Text($"""
                 Last position: {S.MoveManager.LastPosition}
@@ -70,7 +70,7 @@ internal static unsafe class TabDebug
                 Animation locked: {Player.IsAnimationLocked} / {Player.AnimationLock}
                 """);
         }
-        if (ImGui.CollapsingHeader("Quest markers"))
+        if (ImGui.CollapsingHeader(Loc.T("Quest markers")))
         {
             var markers = AgentHUD.Instance()->MapMarkers.AsSpan();
             for (var i = 0; i < markers.Length; i++)
@@ -84,26 +84,26 @@ internal static unsafe class TabDebug
                 ImGui.Separator();
             }
         }
-        if (ImGui.Button("copy target descriptor"))
+        if (ImGui.Button(Loc.T("copy target descriptor")))
         {
             if (Svc.Targets.Target != null) Copy(new ObjectDescriptor(Svc.Targets.Target, true).AsCtorString());
         }
-        if (ImGui.CollapsingHeader("Auto interact"))
+        if (ImGui.CollapsingHeader(Loc.T("Auto interact")))
         {
-            ImGuiEx.Text($"Target: {ExecAutoInteract.WasInteracted(Svc.Targets.Target)}");
-            ImGuiEx.Text($"Auto interacted objects: {ExecAutoInteract.InteractedObjects.Print("\n")}");
+            ImGuiEx.Text(Loc.F("Target: {0}", ExecAutoInteract.WasInteracted(Svc.Targets.Target)));
+            ImGuiEx.Text(Loc.F("Auto interacted objects: {0}", ExecAutoInteract.InteractedObjects.Print("\n")));
         }
-        if (ImGui.CollapsingHeader("Quests"))
+        if (ImGui.CollapsingHeader(Loc.T("Quests")))
         {
             ImGuiEx.Text($"{Utils.GetQuestArray().Print("\n")}");
         }
-        if (ImGui.CollapsingHeader("Reward pick"))
+        if (ImGui.CollapsingHeader(Loc.T("Reward pick")))
         {
             if (TryGetAddonByName<AtkUnitBase>("JournalResult", out var addon) && IsAddonReady(addon))
             {
                 var canvas = addon->UldManager.NodeList[7];
                 var r = new ReaderJournalResult(addon);
-                ImGuiEx.Text($"Rewards: \n{r.OptionalRewards.Select(x => $"ID:{x.ItemID} / Icon:{x.IconID} / Amount:{x.Amount} / Name:{x.Name} ").Print("\n")}");
+                ImGuiEx.Text(Loc.F("Rewards: \n{0}", r.OptionalRewards.Select(x => $"ID:{x.ItemID} / Icon:{x.IconID} / Amount:{x.Amount} / Name:{x.Name} ").Print("\n")));
                 for (var i = 0; i < 5; i++)
                 {
                     if (ImGui.Button($"{i}"))
@@ -111,7 +111,7 @@ internal static unsafe class TabDebug
                         S.Memory.PickRewardItemUnsafe((nint)canvas->GetComponent(), i);
                     }
                 }
-                if (ImGui.Button("Stress test"))
+                if (ImGui.Button(Loc.T("Stress test")))
                 {
                     TestTaskManager ??= new();
                     for (var i = 0; i < 1000; i++)
@@ -122,9 +122,9 @@ internal static unsafe class TabDebug
                 }
                 if (TestTaskManager != null)
                 {
-                    ImGuiEx.Text($"Task {TestTaskManager.MaxTasks - TestTaskManager.NumQueuedTasks}/{TestTaskManager.MaxTasks}");
+                    ImGuiEx.Text(Loc.F("Task {0}/{1}", TestTaskManager.MaxTasks - TestTaskManager.NumQueuedTasks, TestTaskManager.MaxTasks));
                 }
-                if (ImGui.Button("Stop stress test"))
+                if (ImGui.Button(Loc.T("Stop stress test")))
                 {
                     TestTaskManager.Abort();
                 }

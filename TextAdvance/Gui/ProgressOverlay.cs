@@ -20,7 +20,7 @@ public class ProgressOverlay : EzOverlayWindow
         if (ImGui.IsWindowHovered())
         {
             ImGui.SetMouseCursor(ImGuiMouseCursor.Hand);
-            ImGui.SetTooltip("Right click to stop all tasks");
+            ImGui.SetTooltip(Loc.T("Right click to stop all tasks"));
             if (ImGui.IsMouseClicked(ImGuiMouseButton.Right))
             {
                 S.EntityOverlay.TaskManager.Abort();

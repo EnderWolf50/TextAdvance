@@ -14,7 +14,7 @@
 
 ## Changes
 
-None. The branch is the upstream base unchanged.
+- Traditional Chinese (Taiwan) interface localization: added `TextAdvance/Loc.cs`, embedded `TextAdvance/Localization/zh-TW.json` (146 catalog entries) in `TextAdvance/TextAdvance.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped the player-facing strings of `TextAdvance.cs`, `Gui/`, `Executors/ExecPickReward.cs`, `Navmesh/MoveManager.cs`, `Memory.cs` and `Utils.cs` in `Loc.T`/`Loc.F`, active only while Dalamud's `UiLanguage` is `tw`. The `/at` help message is a raw string, so its line endings are normalized to `\n` before the catalog lookup. Hard-coded: `Punchline` in `TextAdvance/TextAdvance.json`. Kept English: `Lang.cs` and the Splatoon destination names (game-text matchers), the overlay feature abbreviations (QA, QC, RP, CS, CC, RH, RF, TS, IN), navigation status lines that go to both the log and chat, the reward-order and key names drawn by `ECommons`, and every string inside the `ECommons` and `NightmareUI` submodules.
 
 ## Build and package
 
@@ -50,6 +50,7 @@ Pending in the Taiwan client:
 - Optional-reward picking: `ReaderJournalResult` AtkValue indices 0, 6 and 11, the `JournalCanvasInputData` layout, and the `AtkComponentJournalCanvas` receive-event hook.
 - Quest ID read from `JournalAccept` AtkValue 266 (`TextAdvance/Readers/ReaderJournalAccept.cs`).
 - Navmesh move-to-quest and move-to-flag (`/at mtq`, `/at mtf`).
+- With Dalamud's language set to `tw`, the settings window tabs, the overlay's "paused externally" text, the request wait overlay, the `/at` toggle toast, the `/at g` notifications, the reward-pick chat lines, the `/at mtf` warnings and the `/at` help in `/xlhelp` show Traditional Chinese; after switching Dalamud to English they show English.
 
 Known limitation, same as upstream on the Japanese, German and French clients: `Lang.CofferOf*` holds only English and Korean words, so the gear-coffer reward method cannot pick the role's coffer by name and falls back to a random coffer chosen by icon.
 
