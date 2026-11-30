@@ -124,9 +124,9 @@ c761ed44f3	TextAdvance/Gui/TabConfig.cs	80	translate	P1	Automatically fills item
 b7395409ea	TextAdvance/Gui/TabConfig.cs	84	translate	P1	Automatically confirms cutscene skips upon pressing ESC.	Cutscene=過場動畫#Addon:1207:0	按下 ESC 後自動確認跳過過場動畫。	
 2d2137aed0	TextAdvance/Gui/TabConfig.cs	85	translate	P1	Automatic interaction with quest-related object (IN)	Quest=任務#Addon:12723:0	自動與任務相關物件互動 (IN)	
 592fa7e691	TextAdvance/Gui/TabConfig.cs	86	translate	P1	Automatically interacts with nearby quest-related NPCs and objects.	NPCs=NPC#glossary;Quest=任務#Addon:12723:0	自動與附近任務相關的 NPC 與物件互動。	
-52109f8947	TextAdvance/Gui/TabConfig.cs	89	translate	P1	Overlay		覆蓋層	glossary: overlay=覆蓋層 (not in the 7.31 sheets)
-daeab5a224	TextAdvance/Gui/TabConfig.cs	92	translate	P1	Enable overlay when plugin is enabled	plugin=插件#glossary	插件啟用時啟用覆蓋層	glossary: overlay=覆蓋層 (not in the 7.31 sheets)
-602de0931a	TextAdvance/Gui/TabConfig.cs	96	translate	P1	Overlay offset		覆蓋層位移	glossary: overlay=覆蓋層 (not in the 7.31 sheets)
+52109f8947	TextAdvance/Gui/TabConfig.cs	89	translate	P1	Overlay	overlay=覆蓋層#glossary	覆蓋層	glossary: overlay=覆蓋層 (not in the 7.31 sheets)
+daeab5a224	TextAdvance/Gui/TabConfig.cs	92	translate	P1	Enable overlay when plugin is enabled	plugin=插件#glossary;overlay=覆蓋層#glossary	插件啟用時啟用覆蓋層	glossary: overlay=覆蓋層 (not in the 7.31 sheets)
+602de0931a	TextAdvance/Gui/TabConfig.cs	96	translate	P1	Overlay offset	overlay=覆蓋層#glossary	覆蓋層位移	glossary: overlay=覆蓋層 (not in the 7.31 sheets)
 6d9f7c4961	TextAdvance/Gui/TabConfig.cs	100	translate	P1	Notifications	!Notifications=訊息清單#Addon:2760:0;!Notifications=訊息通知#Addon:11116:0	通知	
 535ae24cad	TextAdvance/Gui/TabConfig.cs	103	translate	P1	Disable manual plugin state change notification	plugin=插件#glossary	停用手動變更插件狀態的通知	
 c29616a6e5	TextAdvance/Gui/TabConfig.cs	104	translate	P1	Disable notification upon login if character has auto-enable on		停用角色已開啟自動啟用時的登入通知	
@@ -311,9 +311,9 @@ b9e6b0552b	TextAdvance/Lang.cs	22	parser	-	scouting			game-text matcher
 ebbe7da0f7	TextAdvance/Native.cs	56	internal-id	-	FFXIVGAME			window class name
 a0bc0bd556	TextAdvance/Navmesh/MoveManager.cs	26	log	-	[MoveManager] {0}			
 95f0ee54d8	TextAdvance/Navmesh/MoveManager.cs	29	preserve	-	[TextAdvance] {0}			
-812f27e79c	TextAdvance/Navmesh/MoveManager.cs	38	translate	P0	Flag is not set		尚未設定旗標	glossary: flag=旗標 (map flag marker; not in the 7.31 sheets)
-03cd3335d6	TextAdvance/Navmesh/MoveManager.cs	43	translate	P0	Flag is in different zone than current		旗標位於與目前不同的區域	glossary: flag=旗標 (map flag marker; not in the 7.31 sheets)
-b43b1b704f	TextAdvance/Navmesh/MoveManager.cs	64	translate	P0	Failed to move to flag		移動到旗標失敗	glossary: flag=旗標 (map flag marker; not in the 7.31 sheets)
+812f27e79c	TextAdvance/Navmesh/MoveManager.cs	38	translate	P0	Flag is not set	flag=旗標#glossary	尚未設定旗標	glossary: flag=旗標 (map flag marker; not in the 7.31 sheets)
+03cd3335d6	TextAdvance/Navmesh/MoveManager.cs	43	translate	P0	Flag is in different zone than current	flag=旗標#glossary;zone=區域#glossary	旗標位於與目前不同的區域	glossary: flag=旗標 (map flag marker; not in the 7.31 sheets)
+b43b1b704f	TextAdvance/Navmesh/MoveManager.cs	64	translate	P0	Failed to move to flag	flag=旗標#glossary	移動到旗標失敗	glossary: flag=旗標 (map flag marker; not in the 7.31 sheets)
 5cad55bac5	TextAdvance/Navmesh/MoveManager.cs	68	log	-	Nav to flag {0:F1}, {1} corrections			
 b0bc61b345	TextAdvance/Navmesh/MoveManager.cs	90	translate	P0	Failed to move to 2d point		移動到 2D 座標點失敗	
 a2eecbc040	TextAdvance/Navmesh/MoveManager.cs	95	log	-	Nav to 2d point {0:F1}, {1} corrections, distance={2:F1}			
@@ -371,7 +371,7 @@ dedf66ea6b	TextAdvance/SplatoonHandler.cs	14	parser	-	Zielort			game-text matche
 6dc64f33c3	TextAdvance/TextAdvance.cs	41	preserve	-	TextAdvance			
 e75bdfddae	TextAdvance/TextAdvance.cs	45	preserve	-	/at			
 f4be490a0a	TextAdvance/TextAdvance.cs	66	preserve	-	/at			
-d9dd00c3af	TextAdvance/TextAdvance.cs	69	translate	P0	toggles TextAdvance plugin.\\n/at y|yes|e|enable - turns on TextAdvance.\n/at n|no|d|disable - turns off TextAdvance.\n/at c|config|s|settings - opens TextAdvance settings.\n/at g - toggles visual quest target markers\n/at mtq - move to the first available quest location, if present (requires navmesh integration to be enabled)\n/at mtqstop - cancel all pending movement tasks\n/at mtf - move to flag	plugin=插件#glossary;!The First=第一世界#PlaceName:3701:0;!Cancel All=全部取消#Addon:8536:0;Quest=任務#Addon:12723:0	切換 TextAdvance 插件。\\n/at y|yes|e|enable - 開啟 TextAdvance。\n/at n|no|d|disable - 關閉 TextAdvance。\n/at c|config|s|settings - 開啟 TextAdvance 設定。\n/at g - 切換任務目標視覺標記\n/at mtq - 移動到第一個可用的任務地點，如果有的話（需要啟用 navmesh 整合）\n/at mtqstop - 取消所有待處理的移動工作\n/at mtf - 移動到旗標	glossary: flag=旗標 (map flag marker; not in the 7.31 sheets); the source's literal \\n is kept
+d9dd00c3af	TextAdvance/TextAdvance.cs	69	translate	P0	toggles TextAdvance plugin.\\n/at y|yes|e|enable - turns on TextAdvance.\n/at n|no|d|disable - turns off TextAdvance.\n/at c|config|s|settings - opens TextAdvance settings.\n/at g - toggles visual quest target markers\n/at mtq - move to the first available quest location, if present (requires navmesh integration to be enabled)\n/at mtqstop - cancel all pending movement tasks\n/at mtf - move to flag	plugin=插件#glossary;!The First=第一世界#PlaceName:3701:0;!Cancel All=全部取消#Addon:8536:0;Quest=任務#Addon:12723:0;flag=旗標#glossary	切換 TextAdvance 插件。\\n/at y|yes|e|enable - 開啟 TextAdvance。\n/at n|no|d|disable - 關閉 TextAdvance。\n/at c|config|s|settings - 開啟 TextAdvance 設定。\n/at g - 切換任務目標視覺標記\n/at mtq - 移動到第一個可用的任務地點，如果有的話（需要啟用 navmesh 整合）\n/at mtqstop - 取消所有待處理的移動工作\n/at mtf - 移動到旗標	glossary: flag=旗標 (map flag marker; not in the 7.31 sheets); the source's literal \\n is kept
 9aa816c79f	TextAdvance/TextAdvance.cs	77	preserve	-	\n			
 b256ca4da3	TextAdvance/TextAdvance.cs	87	preserve	-	{0} | {1}{2}			
 e6d8e4bdaa	TextAdvance/TextAdvance.cs	87	preserve	-	 ({0})			
