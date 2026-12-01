@@ -16,6 +16,7 @@
 
 - Traditional Chinese (Taiwan) interface localization: added `TextAdvance/Loc.cs`, embedded `TextAdvance/Localization/zh-TW.json` (146 catalog entries) in `TextAdvance/TextAdvance.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped the player-facing strings of `TextAdvance.cs`, `Gui/`, `Executors/ExecPickReward.cs`, `Navmesh/MoveManager.cs`, `Memory.cs` and `Utils.cs` in `Loc.T`/`Loc.F`, active only while Dalamud's `UiLanguage` is `tw`. The `/at` help message is a raw string, so its line endings are normalized to `\n` before the catalog lookup. Hard-coded: `Punchline` in `TextAdvance/TextAdvance.json`. Kept English: `Lang.cs` and the Splatoon destination names (game-text matchers), the overlay feature abbreviations (QA, QC, RP, CS, CC, RH, RF, TS, IN), navigation status lines that go to both the log and chat, the reward-order and key names drawn by `ECommons`, and every string inside the `ECommons` and `NightmareUI` submodules.
 - Traditional Chinese, gap round: the two Keybinds combos (`Gui/TabConfig.cs`) pass `ImGuiEx.EnumCombo` a name for `Button.NONE`, `Loc.T("None")` (「無」); `ALT`, `SHIFT` and `CTRL` stay key names.
+- Traditional Chinese, review fixes: the Keybinds combos (`Gui/TabConfig.cs`) name `Button.NONE` with `Loc.Label("NONE")`: English shows `NONE` again, as upstream's enum name did, and under `tw` 「無」 keeps `NONE` as its selectable ID.
 
 ## Build and package
 
@@ -53,6 +54,7 @@ Pending in the Taiwan client:
 - Navmesh move-to-quest and move-to-flag (`/at mtq`, `/at mtf`).
 - With Dalamud's language set to `tw`, the Keybinds section's two hold-key combos show 「無」 for no key and still save the choice; in English they show `NONE`.
 - With Dalamud's language set to `tw`, the settings window tabs, the overlay's "paused externally" text, the request wait overlay, the `/at` toggle toast, the `/at g` notifications, the reward-pick chat lines, the `/at mtf` warnings and the `/at` help in `/xlhelp` show Traditional Chinese; after switching Dalamud to English they show English.
+- Keybinds after the review fixes: in English both combos show `NONE`; under `tw` 「無」, and choosing it or a key still saves.
 
 Known limitation, same as upstream on the Japanese, German and French clients: `Lang.CofferOf*` holds only English and Korean words, so the gear-coffer reward method cannot pick the role's coffer by name and falls back to a random coffer chosen by icon.
 
