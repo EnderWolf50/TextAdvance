@@ -57,10 +57,10 @@ internal static class TabConfig
         {
             ImGui.Text(Loc.T("Button to hold to temporarily disable plugin when active:"));
             ImGui.SetNextItemWidth(200f);
-            ImGuiEx.EnumCombo("##HoldDisable", ref C.TempDisableButton);
+            ImGuiEx.EnumCombo("##HoldDisable", ref C.TempDisableButton, new Dictionary<Button, string> { [Button.NONE] = Loc.T("None") });
             ImGui.Text(Loc.T("Button to hold to temporarily enable plugin when inactive:"));
             ImGui.SetNextItemWidth(200f);
-            ImGuiEx.EnumCombo("##HoldEnable", ref C.TempEnableButton);
+            ImGuiEx.EnumCombo("##HoldEnable", ref C.TempEnableButton, new Dictionary<Button, string> { [Button.NONE] = Loc.T("None") });
         })
 
         .Section(Loc.T("Functions"))

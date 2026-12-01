@@ -103,8 +103,10 @@ da42379627	TextAdvance/Gui/TabConfig.cs	41	translate	P1	Enable finder when plugi
 4aea8a9ca1	TextAdvance/Gui/TabConfig.cs	55	translate	P1	Keybinds		按鍵綁定	
 4f08c2d314	TextAdvance/Gui/TabConfig.cs	58	translate	P1	Button to hold to temporarily disable plugin when active:	plugin=插件#glossary	啟用時，按住此按鍵可暫時停用插件：	
 6796f6f720	TextAdvance/Gui/TabConfig.cs	60	internal-id	-				
+068081a15c	TextAdvance/Gui/TabConfig.cs	60	translate	P1	None		無	
 38a05518ba	TextAdvance/Gui/TabConfig.cs	61	translate	P1	Button to hold to temporarily enable plugin when inactive:	plugin=插件#glossary	停用時，按住此按鍵可暫時啟用插件：	
 25dc9e20db	TextAdvance/Gui/TabConfig.cs	63	internal-id	-				
+d97079973b	TextAdvance/Gui/TabConfig.cs	63	translate	P1	None		無	
 1f0520ca2d	TextAdvance/Gui/TabConfig.cs	66	translate	P1	Functions	!Functions=任務內功能#Addon:10062:0	功能	
 2cd0047106	TextAdvance/Gui/TabConfig.cs	69	translate	P1	Automatic quest accept (QA)	Quest=任務#Addon:12723:0	自動接受任務 (QA)	
 c41117e0fc	TextAdvance/Gui/TabConfig.cs	70	translate	P1	Automatically accepts new quests when talking to quest initiating NPC	NPC=NPC#glossary	與發布任務的 NPC 交談時自動接受新任務	
