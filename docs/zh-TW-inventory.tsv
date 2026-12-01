@@ -116,7 +116,7 @@ c27e896e37	TextAdvance/Gui/TabConfig.cs	71	translate	P1	Automatic quest complete
 71e9ae1553	TextAdvance/Gui/TabConfig.cs	74	translate	P1	Automatically picks quest completion reward based on simple rules that are configured below	Quest=任務#Addon:12723:0;Reward=報酬#Addon:463:0	依下方設定的簡單規則自動選擇任務完成報酬	
 5b8d6def57	TextAdvance/Gui/TabConfig.cs	75	translate	P1	Automatic talk skip (TS)		自動跳過對話 (TS)	
 b82e9ba624	TextAdvance/Gui/TabConfig.cs	76	translate	P1	Automatically advances most of the subtitles. Some subtitles may only be advanced manually still.	!Some=簡單顯示#Addon:4151:0	自動推進大部分字幕。部分字幕仍可能只能手動推進。	
-29b57ed92f	TextAdvance/Gui/TabConfig.cs	77	translate	P1	Auto-confirm request handins (RH)		自動確認交納委託 (RH)	
+29b57ed92f	TextAdvance/Gui/TabConfig.cs	77	translate	P1	Auto-confirm request handins (RH)		自動確認繳交委託 (RH)	
 7bb70e8903	TextAdvance/Gui/TabConfig.cs	78	translate	P1	Automatically confirms most of item requests once filled. Some requests may not be automatically confirmed.	!Some=簡單顯示#Addon:4151:0	填好後自動確認大部分物品委託。部分委託可能不會自動確認。	
 9be56ab40a	TextAdvance/Gui/TabConfig.cs	79	translate	P1	Automatic request fill (RF)		自動填入委託 (RF)	
 c761ed44f3	TextAdvance/Gui/TabConfig.cs	80	translate	P1	Automatically fills item request window. Some requests may not be automatically filled.	!Item Request=任務需求#Addon:360:0;!Some=簡單顯示#Addon:4151:0	自動填入物品委託視窗。部分委託可能不會自動填入。	
@@ -237,7 +237,7 @@ b851a48539	TextAdvance/Gui/TabTerritory.cs	53	translate	P1	Remove custom setting
 41a9dfbebc	TextAdvance/Gui/TabTerritory.cs	58	translate	P1	Automatic quest complete	Quest=任務#Addon:12723:0	自動完成任務	
 848f722f10	TextAdvance/Gui/TabTerritory.cs	59	translate	P1	Automatic reward pick (RP) (BETA)	!RP=績點#Addon:9583:0;Reward=報酬#Addon:463:0	自動選擇報酬 (RP) (BETA)	
 2179e2a567	TextAdvance/Gui/TabTerritory.cs	60	translate	P1	Automatic talk skip		自動跳過對話	
-c27571e51b	TextAdvance/Gui/TabTerritory.cs	61	translate	P1	Semi-automatic request handin		半自動交納委託	
+c27571e51b	TextAdvance/Gui/TabTerritory.cs	61	translate	P1	Semi-automatic request handin		半自動繳交委託	
 a19386bcec	TextAdvance/Gui/TabTerritory.cs	62	translate	P1	Automatic request fill (RF) (NEW!)		自動填入委託 (RF) (NEW!)	
 2d051f15bf	TextAdvance/Gui/TabTerritory.cs	63	translate	P1	Automatic ESC press during cutscene	Cutscene=過場動畫#Addon:1207:0	過場動畫中自動按下 ESC	
 021d699a77	TextAdvance/Gui/TabTerritory.cs	64	translate	P1	Automatic cutscene skip confirmation	Cutscene=過場動畫#Addon:1207:0	自動確認跳過過場動畫	
